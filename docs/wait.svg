@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="463" viewBox="0 0 1000 463" font-family="Arial, sans-serif" fill="#152834" role="img" aria-labelledby="title desc">
+<title id="title">How long did it take?</title>
+<desc id="desc">Time from broadcast to each selected event. A line at 20 years marks the cutoff.</desc>
+<rect x="0" y="0" width="1000" height="100%" fill="#f7f8f6" rx="13"/>
+<text x="32" y="34" font-family="monospace" font-size="13" font-weight="bold" fill="#076c62" letter-spacing="2">CALLED IT?  /  CASE NOTES</text>
+<text x="32" y="78" font-family="Georgia, serif" font-size="36">How long did it take?</text>
+<text x="966" y="74" font-size="16" text-anchor="end">Years after broadcast</text>
+<path d="M32 96H968" stroke="#cbd5d6"/>
+<g transform="translate(0 136)">
+  <text x="32" y="-2" font-size="17" font-weight="bold">Super Bowl XXVI</text>
+  <text x="32" y="17" font-size="13" fill="#546975">The Simpsons · S03E14</text>
+  <path d="M316 0H830" stroke="#d6e1df" stroke-width="3"/>
+  <path d="M316 0H316.14071910932654" stroke="#076c62" stroke-width="4"/>
+  <circle cx="316.14071910932654" cy="0" r="6" fill="#076c62"/>
+  <text x="966" y="6" text-anchor="end" font-size="16" font-family="monospace">3d</text>
+</g>
+<g transform="translate(0 191)">
+  <text x="32" y="-2" font-size="17" font-weight="bold">Holmström wins the prize</text>
+  <text x="32" y="17" font-size="13" fill="#546975">The Simpsons · S22E01</text>
+  <path d="M316 0H830" stroke="#d6e1df" stroke-width="3"/>
+  <path d="M316 0H419.4754517247673" stroke="#076c62" stroke-width="4"/>
+  <circle cx="419.4754517247673" cy="0" r="6" fill="#076c62"/>
+  <text x="966" y="6" text-anchor="end" font-size="16" font-family="monospace">6y 14d</text>
+</g>
+<g transform="translate(0 246)">
+  <text x="32" y="-2" font-size="17" font-weight="bold">Hello Kitty Island Adventure</text>
+  <text x="32" y="17" font-size="13" fill="#546975">South Park · S10E08</text>
+  <path d="M316 0H830" stroke="#d6e1df" stroke-width="3"/>
+  <path d="M316 0H604.0520167913853" stroke="#076c62" stroke-width="4"/>
+  <circle cx="604.0520167913853" cy="0" r="6" fill="#076c62"/>
+  <text x="966" y="6" text-anchor="end" font-size="16" font-family="monospace">16y 297d</text>
+</g>
+<g transform="translate(0 301)">
+  <text x="32" y="-2" font-size="17" font-weight="bold">Disney buys the Fox studio</text>
+  <text x="32" y="17" font-size="13" fill="#546975">The Simpsons · S10E05</text>
+  <path d="M316 0H830" stroke="#d6e1df" stroke-width="3"/>
+  <path d="M316 0H664.8426720204417" stroke="#b24027" stroke-width="4"/>
+  <circle cx="664.8426720204417" cy="0" r="6" fill="#b24027"/>
+  <text x="966" y="6" text-anchor="end" font-size="16" font-family="monospace">20y 132d</text>
+</g>
+<g transform="translate(0 356)">
+  <text x="32" y="-2" font-size="17" font-weight="bold">Cypress Hill with the LSO</text>
+  <text x="32" y="17" font-size="13" fill="#546975">The Simpsons · S07E24</text>
+  <path d="M316 0H830" stroke="#d6e1df" stroke-width="3"/>
+  <path d="M316 0H798.194578808068" stroke="#b24027" stroke-width="4"/>
+  <circle cx="798.194578808068" cy="0" r="6" fill="#b24027"/>
+  <text x="966" y="6" text-anchor="end" font-size="16" font-family="monospace">28y 52d</text>
+</g>
+<path d="M658.6666666666666 105V383" stroke="#152834" stroke-dasharray="4 4" stroke-width="1.5"/>
+<text x="316" y="405" text-anchor="middle" font-size="14" font-family="monospace">0y</text>
+<text x="487.3333333333333" y="405" text-anchor="middle" font-size="14" font-family="monospace">10y</text>
+<text x="658.6666666666666" y="405" text-anchor="middle" font-size="14" font-family="monospace">20y cutoff</text>
+<text x="830" y="405" text-anchor="middle" font-size="14" font-family="monospace">30y</text>
+<text x="32" y="440" font-size="14" fill="#546975">Selected realized events only. The timing implied by the episode is scored separately.</text>
+</svg>

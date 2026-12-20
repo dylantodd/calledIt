@@ -1,0 +1,321 @@
+{
+  "asOf": "2026-12-20",
+  "collection": "Curated examples",
+  "review": "Source review only. No complete episode audits.",
+  "cases": [
+    {
+      "id": "fox",
+      "show": "The Simpsons",
+      "episode": "S10E05",
+      "name": "When You Dish Upon a Star",
+      "aired": "1998-11-08",
+      "kind": "Sight gag",
+      "title": "Disney owns the Fox film studio",
+      "outcome": "realized",
+      "event": "2019-03-20",
+      "target": null,
+      "scene": "A studio sign places 20th Century Fox under Disney. The sign gives no deadline.",
+      "note": "Disney announced its agreement on December 14, 2017. The purchase closed on March 20, 2019. Ownership is the test, so the closing date counts. The deal included the film studio and excluded several other Fox businesses.",
+      "rule": "Disney must take ownership of the studio. An announced deal alone is insufficient.",
+      "sources": [
+        {
+          "label": "Apple TV · episode",
+          "url": "https://tv.apple.com/us/episode/when-you-dish-upon-a-star/umc.cmc.642x5ml6ownffeetc5c92o0bp?showId=umc.cmc.1kfo3z1jtaj8ff6wsh9cvxbwu"
+        },
+        {
+          "label": "CBS · sign",
+          "url": "https://www.cbsnews.com/pittsburgh/news/the-simpsons-predicted-disney-would-buy-fox/"
+        },
+        {
+          "label": "Disney · agreement",
+          "url": "https://investors.thewaltdisneycompany.com/news/news-details/2017/The-Walt-Disney-Company-To-Acquire-Twenty-First-Century-Fox-Inc--After-Spinoff-Of-Certain-Businesses-For-52-4-Billion-In-Stock-12-14-2017/default.aspx"
+        },
+        {
+          "label": "SEC · closing",
+          "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448921000220/dis-20211002.htm"
+        }
+      ],
+      "short": "Disney buys the Fox studio"
+    },
+    {
+      "id": "kitty",
+      "show": "South Park",
+      "episode": "S10E08",
+      "name": "Make Love, Not Warcraft",
+      "aired": "2006-10-04",
+      "kind": "Fictional title",
+      "title": "Hello Kitty Island Adventure becomes a real game",
+      "outcome": "realized",
+      "event": "2023-07-28",
+      "target": null,
+      "scene": "When the boys start talking about World of Warcraft, Butters names the game he plays instead.",
+      "note": "Apple Arcade released a game with the exact title. An earlier April Fools announcement falls short. The developer denies an affiliation with South Park. A name match alone tells us little about inspiration.",
+      "rule": "A playable game must be publicly released under that exact title.",
+      "sources": [
+        {
+          "label": "South Park · episode",
+          "url": "https://southpark.cc.com/episodes/hk2x6r/south-park-make-love-not-warcraft-season-10-ep-8"
+        },
+        {
+          "label": "Daily Dot · dialogue",
+          "url": "https://dailydot.com/hello-kitty-island-adventure-south-park-real-game"
+        },
+        {
+          "label": "Apple · release",
+          "url": "https://www.apple.com/newsroom/2023/07/join-hello-kitty-and-friends-on-a-charming-island-adventure-on-apple-arcade/"
+        },
+        {
+          "label": "VICE · interview",
+          "url": "https://www.vice.com/en/article/logan-beru-director-of-marketing-dishes-on-hello-kitty-island-adventure-and-how-it-became-a-cozy-game-icon-interview/"
+        }
+      ],
+      "short": "Hello Kitty Island Adventure"
+    },
+    {
+      "id": "nobel",
+      "show": "The Simpsons",
+      "episode": "S22E01",
+      "name": "Elementary School Musical",
+      "aired": "2010-09-26",
+      "kind": "Prize pool",
+      "title": "Milhouse picks Bengt Holmström",
+      "outcome": "realized",
+      "event": "2016-10-10",
+      "target": {
+        "from": "2010-10-11",
+        "to": "2010-10-11",
+        "label": "2010 award cycle",
+        "basis": "Inferred from the episode’s betting pool"
+      },
+      "scene": "Milhouse’s pick for the economics prize appears on a betting sheet as the children wait for the awards.",
+      "note": "Diamond, Mortensen and Pissarides won in 2010. Holmström shared the prize with Oliver Hart in 2016. The name is a match. Interpreting the bet as a pick for the upcoming awards gives it a separate timing miss.",
+      "rule": "Holmström must win or share the economics prize. Grade the 2010 pool separately from an eventual win.",
+      "sources": [
+        {
+          "label": "Rotten Tomatoes · date",
+          "url": "https://www.rottentomatoes.com/tv/the_simpsons/s22/e01"
+        },
+        {
+          "label": "Boston Globe · scene",
+          "url": "https://www.bostonglobe.com/metro/2016/10/11/simpsons-character-milhouse-predicted-mit-professor-bengt-holmstrom-would-win-nobel/DO33f8GZTIqArzyKgBprCJ/story.html"
+        },
+        {
+          "label": "Academy · 2010",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-12.pdf#page=1"
+        },
+        {
+          "label": "Academy · 2016",
+          "url": "https://www.nobelprize.org/uploads/2018/06/press-37.pdf#page=1"
+        }
+      ],
+      "short": "Holmström wins the prize"
+    },
+    {
+      "id": "football",
+      "show": "The Simpsons",
+      "episode": "S03E14",
+      "name": "Lisa the Greek",
+      "aired": "1992-01-23",
+      "kind": "Game pick",
+      "title": "Washington wins Super Bowl XXVI",
+      "outcome": "realized",
+      "event": "1992-01-26",
+      "target": {
+        "from": "1992-01-26",
+        "to": "1992-01-26",
+        "label": "Super Bowl XXVI",
+        "basis": "The game identifies the date"
+      },
+      "scene": "Lisa ties the outcome of the Washington versus Buffalo game to her feelings about her dad.",
+      "note": "Three days after the original broadcast, Washington defeated Buffalo 37 to 24. This case concerns only that game. The teams were known, so a right pick here has a different baseline from a distant acquisition.",
+      "rule": "Washington must beat Buffalo in Super Bowl XXVI. A different season cannot substitute.",
+      "sources": [
+        {
+          "label": "TIME · scene and date",
+          "url": "https://time.com/5510210/simpsons-super-bowl-predictions/"
+        },
+        {
+          "label": "Wikisimpsons · episode",
+          "url": "https://simpsonswiki.com/wiki/Lisa_the_Greek"
+        },
+        {
+          "label": "NFL · result",
+          "url": "https://www.nfl.com/photos/best-of-the-super-bowl-09000d5d8184d0f0"
+        }
+      ],
+      "short": "Super Bowl XXVI"
+    },
+    {
+      "id": "lso",
+      "show": "The Simpsons",
+      "episode": "S07E24",
+      "name": "Homerpalooza",
+      "aired": "1996-05-19",
+      "kind": "Show-inspired event",
+      "title": "Cypress Hill performs with the London Symphony Orchestra",
+      "outcome": "realized",
+      "event": "2024-07-10",
+      "target": null,
+      "scene": "Cypress Hill and the London Symphony Orchestra wind up on the same bill.",
+      "note": "The two acts played together at London’s Royal Albert Hall. The episode helped inspire the concert. It belongs in an archive of things that happened, with a clear flag for influence.",
+      "rule": "The named group and orchestra must perform together at a real concert.",
+      "sources": [
+        {
+          "label": "Rotten Tomatoes · date",
+          "url": "https://www.rottentomatoes.com/tv/the_simpsons/s07/e24"
+        },
+        {
+          "label": "ABC · inspiration",
+          "url": "https://www.abc.net.au/news/2024-07-11/cypress-hill-london-symphony-orchestra-concert-the-simpsons/104086744"
+        },
+        {
+          "label": "Royal Albert Hall · concert",
+          "url": "https://catalogue.royalalberthall.com/Record.aspx?id=Work13246&src=CalmView.Works"
+        },
+        {
+          "label": "Cypress Hill · recap",
+          "url": "https://cypresshill.com/2024/07/11/a-simpsons-joke-comes-true-for-cypress-hill/"
+        }
+      ],
+      "short": "Cypress Hill with the LSO"
+    },
+    {
+      "id": "oil",
+      "show": "Futurama",
+      "episode": "S03E13",
+      "name": "Bendin’ in the Wind",
+      "aired": "2001-04-22",
+      "kind": "Dated dialogue",
+      "title": "Petroleum reserves run dry in 2038",
+      "outcome": "open",
+      "event": null,
+      "target": {
+        "from": "2038-01-01",
+        "to": "2038-12-31",
+        "label": "During 2038",
+        "basis": "Year stated in dialogue"
+      },
+      "scene": "While Fry tries to start an old van, the dialogue dates the exhaustion of petroleum reserves to 2038.",
+      "note": "A Reddit timeline says 2028. Two transcripts agree on 2038. Keep the forecast open even though its 20-year comparison window closed in 2021. Direct footage and a timestamp are still needed.",
+      "rule": "Use global proved crude oil reserves as a proxy. Require positive reserves at the start of 2038 and documented exhaustion that year. Continued production from reserves after 2038 weighs against a literal reading. Missing data stays unresolved.",
+      "sources": [
+        {
+          "label": "Reddit · lead",
+          "url": "https://www.reddit.com/r/cartoons/comments/1qba1lc/in_cartoons_what_are_examples_of_upcoming_dates/"
+        },
+        {
+          "label": "Rotten Tomatoes · date",
+          "url": "https://www.rottentomatoes.com/tv/futurama/s03/e13"
+        },
+        {
+          "label": "IMSDb · transcript",
+          "url": "https://imsdb.com/transcripts/Futurama-Bendin%27-In-The-Wind.html"
+        },
+        {
+          "label": "Forever Dreaming · transcript",
+          "url": "https://transcripts.foreverdreaming.org/viewtopic.php?t=62358"
+        }
+      ]
+    },
+    {
+      "id": "mars",
+      "show": "The Simpsons",
+      "episode": "S27E16",
+      "name": "The Marge-ian Chronicles",
+      "aired": "2016-03-13",
+      "kind": "Flash-forward",
+      "title": "People live on Mars in 2051",
+      "outcome": "open",
+      "event": null,
+      "target": {
+        "from": "2051-01-01",
+        "to": "2051-12-31",
+        "label": "During 2051",
+        "basis": "Story year inferred from the flash-forward"
+      },
+      "scene": "An earlier Mars launch falls through. A flash-forward later shows people living on Mars.",
+      "note": "The fictional mission plan and the later scene are different claims. The displayed target here is the year of habitation. An earlier landing alone would leave that question open.",
+      "rule": "Require independent confirmation that people reside in a surface habitat on Mars during 2051. A flyby, a plan or a robotic mission does not qualify.",
+      "sources": [
+        {
+          "label": "Rotten Tomatoes · date",
+          "url": "https://www.rottentomatoes.com/tv/the_simpsons/s27/e16"
+        },
+        {
+          "label": "Wikisimpsons · plot",
+          "url": "https://simpsonswiki.com/wiki/The_Marge-ian_Chronicles"
+        },
+        {
+          "label": "WatchMojo · flash-forward",
+          "url": "https://www.watchmojo.com/articles/top-10-simpsons-predictions-that-havent-come-true-yet"
+        },
+        {
+          "label": "NASA · Mars",
+          "url": "https://science.nasa.gov/mars/"
+        }
+      ]
+    },
+    {
+      "id": "dart",
+      "show": "Futurama",
+      "episode": "S01E08",
+      "name": "A Big Piece of Garbage",
+      "aired": "1999-05-11",
+      "kind": "Loose analogy",
+      "title": "A collision deflects a threat in space",
+      "outcome": "partial",
+      "event": "2022-09-26",
+      "target": null,
+      "scene": "A second ball of garbage is fired at an incoming mass of waste to divert it from Earth.",
+      "note": "NASA’s DART spacecraft altered the orbit of Dimorphos. It was a controlled test on a harmless asteroid moonlet. The shared mechanism makes a good analogy, but the target, threat and projectile differ.",
+      "rule": "For the literal gag, require an incoming mass of waste to be diverted with another mass of waste. DART serves only as a comparison.",
+      "sources": [
+        {
+          "label": "Rotten Tomatoes · date",
+          "url": "https://www.rottentomatoes.com/tv/futurama/s01/e08"
+        },
+        {
+          "label": "Episode synopsis",
+          "url": "https://en.wikipedia.org/wiki/A_Big_Piece_of_Garbage"
+        },
+        {
+          "label": "NASA · impact",
+          "url": "https://science.nasa.gov/mission/Dart/"
+        },
+        {
+          "label": "NASA · result",
+          "url": "https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/"
+        },
+        {
+          "label": "NASA · threat status",
+          "url": "https://science.nasa.gov/planetary-defense-dart/"
+        }
+      ]
+    },
+    {
+      "id": "marathon",
+      "show": "Family Guy",
+      "episode": "S11E16",
+      "name": "Turban Cowboy",
+      "aired": "2013-03-17",
+      "kind": "Altered clip",
+      "title": "A supposed Boston Marathon prediction",
+      "outcome": "excluded",
+      "event": null,
+      "target": null,
+      "scene": "A circulating edit joins a marathon scene to a separate explosion scene.",
+      "note": "Reporting on the original episode confirms the scenes were unrelated. Combining them created the alleged prediction. The case remains visible for fact-checking and never earns credit.",
+      "rule": "The original broadcast would need to depict a bombing at that race in a single connected sequence.",
+      "sources": [
+        {
+          "label": "Apple TV · episode",
+          "url": "https://tv.apple.com/us/episode/turban-cowboy/umc.cmc.4959ysegloxb0xph1myn3nd00?showId=umc.cmc.19tw0rz87wtuskutsuzcqo8z9"
+        },
+        {
+          "label": "AP via CBS · edit",
+          "url": "https://www.cbsnews.com/news/fox-pulls-family-guy-episode-that-depicts-deaths-at-boston-marathon/"
+        }
+      ]
+    }
+  ]
+}

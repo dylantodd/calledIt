@@ -1,0 +1,66 @@
+[
+  {
+    "years": 5,
+    "count": 1,
+    "ids": [
+      "football"
+    ]
+  },
+  {
+    "years": 10,
+    "count": 2,
+    "ids": [
+      "nobel",
+      "football"
+    ]
+  },
+  {
+    "years": 15,
+    "count": 2,
+    "ids": [
+      "nobel",
+      "football"
+    ]
+  },
+  {
+    "years": 20,
+    "count": 3,
+    "ids": [
+      "kitty",
+      "nobel",
+      "football"
+    ]
+  },
+  {
+    "years": 25,
+    "count": 4,
+    "ids": [
+      "fox",
+      "kitty",
+      "nobel",
+      "football"
+    ]
+  },
+  {
+    "years": 30,
+    "count": 5,
+    "ids": [
+      "fox",
+      "kitty",
+      "nobel",
+      "football",
+      "lso"
+    ]
+  },
+  {
+    "years": "Any",
+    "count": 5,
+    "ids": [
+      "fox",
+      "kitty",
+      "nobel",
+      "football",
+      "lso"
+    ]
+  }
+]

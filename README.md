@@ -1,2 +1,57 @@
-# calledIt
-How often does television predict the future?
+# Called It?
+
+**Does *The Simpsons* get more right than other shows, or does it just take more shots?**
+
+A small, reproducible study of predictions in *The Simpsons*, *South Park*, *Family Guy* and *Futurama*. Start with a joke, check the dates and try changing the rules.
+
+**v0.1.0** · [Interactive report](dist/index.html) · [Case data](data/cases.json) · [Method](docs/method.md) · [Episode queue](data/queue.json)
+
+Download the repository and open `dist/index.html` in a browser. It runs offline. The source links need a connection.
+
+![Time from broadcast to five selected events. Three occurred within 20 years. Two took longer.](docs/wait.svg)
+
+## What changed when we moved the cutoff?
+
+Of the five deliberately selected events that eventually happened, **three** occurred within 20 years. Set the window to **Any** and all five count. This is a demonstration of how scoring works. The selection tells us nothing about the proportion of all predictions that came true.
+
+- **The studio sign.** Disney completed its purchase of the business containing the Fox film studio 20 years and 132 days after the episode. Signing a deal would have landed inside the cutoff. Ownership landed outside it.
+- **The betting pool.** Milhouse picked the right economist. The pick was six years early if the pool was for the 2010 awards. The report keeps both facts visible.
+- **The concert.** Cypress Hill and the London Symphony Orchestra performed together after the episode helped inspire them. A match can be real and still tell us little about independent foresight.
+
+Each case has a test, a short rationale and [dated sources](data/cases.json). The report also includes two future leads, one partial resemblance and one edited clip. The nine examples come from source research. Full-episode review is pending.
+
+## A pilot with a finish line
+
+| Milestone | Deliverable | Done when |
+| --- | --- | --- |
+| v0.1.0 · Gallery | Nine cases, seven window settings, a reproducible draw and an offline report | Complete. Regeneration and tests pass. |
+| v0.2.0 · Episode audit | Four review sessions, each covering one show's two episodes | All eight episodes have a review status. Preserve zeroes and missing footage. Freeze candidate criteria before searching for outcomes. |
+| v1.0.0 · Findings | A short report comparing what the episode review found with what fans listed | Publish coverage, candidate yield, unresolved records and one reproducible chart. If evidence is sparse, report that finding and close the pilot. |
+
+The **first release is useful by itself**. A larger comparative study requires a new sampling plan. A show leaderboard, automatic scraping and a complete series archive are outside the pilot.
+
+## Reproduce it
+
+Use Node.js 22 or later. No packages, accounts, database or API keys are required.
+
+```sh
+node --test
+node src/build.mjs --check
+```
+
+After editing a case, run `node src/build.mjs` and commit the refreshed report, figure and JSON outputs together. The GitHub Actions workflow checks consistency on pushes and pull requests. For static hosting, publish the tracked `dist/` directory with no build command.
+
+| File | Purpose |
+| --- | --- |
+| [cases.json](data/cases.json) | Event tests, dates, verdicts, sources and open leads |
+| [roster.json](data/roster.json) | Frozen frame of 135 regular US broadcasts from 2000 and 2001 |
+| [queue.json](data/queue.json) | Eight deterministic selections and their pool sizes |
+| [review.csv](data/review.csv) | Editable episode log. Blank counts mean unreviewed. |
+| [results.json](data/results.json) | Recomputed counts and case IDs at each window |
+| [method.md](docs/method.md) | Eligibility, sampling, evidence checks and an extraction prompt |
+
+## Sources and tools
+
+The episode roster and selection are adapted from [TVmaze](https://www.tvmaze.com/api) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Those data remain under that license. Every row links to its listing. Changes include filtering, date normalization, episode codes and sample selection. Evidence links and original summaries take the place of redistributed scripts or footage.
+
+Research and development used AI assistance. Source links, decision rules, input data and tests are included so a reader can check the work and challenge a decision.

@@ -1,0 +1,66 @@
+[
+  {
+    "show": "The Simpsons",
+    "episode": "S11E21",
+    "aired": "2000-05-14",
+    "name": "It's a Mad, Mad, Mad, Mad Marge",
+    "url": "https://www.tvmaze.com/seasons/322/the-simpsons-season-11/episodes",
+    "poolSize": 21
+  },
+  {
+    "show": "The Simpsons",
+    "episode": "S12E18",
+    "aired": "2001-04-29",
+    "name": "Trilogy of Error",
+    "url": "https://www.tvmaze.com/seasons/323/the-simpsons-season-12/episodes",
+    "poolSize": 19
+  },
+  {
+    "show": "South Park",
+    "episode": "S04E08",
+    "aired": "2000-07-12",
+    "name": "Something You Can Do with Your Finger (a.k.a. Fingerbang)",
+    "url": "https://www.tvmaze.com/shows/112/south-park/episodes",
+    "poolSize": 18
+  },
+  {
+    "show": "South Park",
+    "episode": "S05E04",
+    "aired": "2001-07-11",
+    "name": "Scott Tenorman Must Die",
+    "url": "https://www.tvmaze.com/shows/112/south-park/episodes",
+    "poolSize": 14
+  },
+  {
+    "show": "Family Guy",
+    "episode": "S02E15",
+    "aired": "2000-06-13",
+    "name": "Dammit Janet",
+    "url": "https://www.tvmaze.com/seasons/339/family-guy-season-2/episodes",
+    "poolSize": 18
+  },
+  {
+    "show": "Family Guy",
+    "episode": "S03E09",
+    "aired": "2001-09-05",
+    "name": "Mr. Saturday Knight",
+    "url": "https://www.tvmaze.com/seasons/340/family-guy-season-3/episodes",
+    "poolSize": 16
+  },
+  {
+    "show": "Futurama",
+    "episode": "S02E09",
+    "aired": "2000-02-06",
+    "name": "Why Must I Be a Crustacean in Love",
+    "url": "https://www.tvmaze.com/shows/538/futurama/episodes",
+    "poolSize": 15
+  },
+  {
+    "show": "Futurama",
+    "episode": "S03E07",
+    "aired": "2001-02-18",
+    "name": "The Day the Earth Stood Stupid",
+    "url": "https://www.tvmaze.com/shows/538/futurama/episodes",
+    "poolSize": 14
+  }
+]

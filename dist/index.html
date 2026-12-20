@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Called It? | A field guide to TV predictions</title>
+<meta name="description" content="Explore nine TV predictions, change the time limit, and check the evidence from four animated series.">
+<style>:root{--paper:#f7f8f6;--ink:#152834;--quiet:#536570;--sea:#03685f;--rust:#ad4229;--line:#cbd5d6;--blue:#e6eef0;--mono:ui-monospace,'Cascadia Mono',Consolas,monospace}
+*{box-sizing:border-box}
+html{scroll-padding-top:20px}
+body{margin:auto;padding:0 clamp(16px,4vw,64px);max-width:1250px;background:var(--paper);color:var(--ink);font:16px/1.5 Arial,Helvetica,sans-serif}
+a{color:var(--sea);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration:underline}
+button{cursor:pointer;color:inherit;background:transparent;padding:0;border:none;font:inherit}
+:focus-visible{outline:3px solid #2d7894;outline-offset:3px}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:14px}
+header{border-bottom:1px solid var(--line);padding:22px 0}
+header a,.nav a{text-decoration:none;color:var(--ink)}
+.nav,.brand{display:flex;gap:24px;align-items:center}
+.brand{gap:11px;font-size:23px;font-weight:750;letter-spacing:-1px}
+.brand svg{color:var(--sea)}
+.eyebrow,.label,.meta,footer{font:600 11px/1.5 var(--mono);text-transform:uppercase;letter-spacing:.09em;color:var(--quiet)}
+.eyebrow{color:var(--sea);margin-top:44px}
+h1,h2,p{margin:0}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.045em;font-weight:400;line-height:1.06;text-wrap:balance}
+h1{font-size:clamp(43px,6vw,78px);margin:10px 0 14px}
+h1 span{color:var(--rust)}
+.lede{max-width:660px;font-size:clamp(16px,1.7vw,19px);color:var(--quiet)}
+#tabs{display:flex;gap:clamp(15px,3.5vw,38px);margin-top:28px;border-bottom:1px solid var(--line)}
+#tabs button{font-size:15px;color:var(--quiet);padding:14px 0;border-bottom:3px solid transparent;font-weight:bold}
+#tabs [aria-pressed=true]{color:var(--sea);border-color:currentColor}
+.work{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(22px,4vw,52px);margin:30px 0 44px;align-items:start}
+.work>*{min-width:0}
+#windows{display:flex;flex-wrap:wrap;gap:5px;margin-top:11px}
+#windows button{min-height:40px;flex:1 1 36px;padding:6px 2px;border-radius:5px;background:#edf0ee;border:1px solid var(--line);font:600 14px var(--mono)}
+#windows [aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+#windows button:hover{border-color:var(--sea)}
+#summary{margin:20px 0 14px;font-size:19px;font-weight:650;letter-spacing:-.025em;text-wrap:balance}
+#controls[hidden]+#summary{margin-top:0}
+.row{width:100%;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:11px 14px;text-align:left;padding:16px;border-top:1px solid var(--line);align-items:center;position:relative}
+.row[aria-pressed=true]{box-shadow:inset 3px 0 var(--sea);background:#e4efec}
+.row:hover{background:#e9eeeb}
+.rowtext,.stats{display:grid;gap:3px}
+.title{font-size:16px;line-height:1.27;font-weight:600;letter-spacing:-.018em}
+.stats{font:600 14px var(--mono);text-align:right;white-space:nowrap}
+.stats span{font:600 12px Arial,sans-serif;color:var(--sea)}
+.late .stats span{color:var(--rust)}
+.track{grid-column:1/-1;background:#d2dddc;position:relative;margin:1px 3px 2px;height:4px;border-radius:5px}
+.track i{position:absolute;height:100%;left:0;background:currentColor;color:var(--sea);border-radius:5px}
+.late .track i{color:var(--rust)}
+.track i::after{content:'';width:10px;height:10px;background:currentColor;position:absolute;top:-3px;right:-5px;border-radius:50%}
+.track b{position:absolute;width:2px;top:-6px;height:16px;background:var(--ink)}
+.fine,.episode{font-size:13px;color:var(--quiet);line-height:1.48}
+#caption{margin:14px 0}
+aside{background:#fff;border:1px solid var(--line);border-radius:12px;padding:clamp(18px,2.5vw,30px);font-size:15px}
+aside .meta{color:var(--sea)}
+h2{font-size:clamp(28px,3vw,37px);margin:10px 0}
+aside h2{font-size:clamp(26px,2.4vw,33px)}
+aside p{margin:14px 0}
+.episode{margin-top:8px}
+dl{margin:18px 0 12px;padding:11px 0;border-block:1px solid var(--line);font-size:14px}
+dl div{display:flex;gap:10px;justify-content:space-between;padding:4px 0}
+dt{color:var(--quiet)}
+dd{margin:0;text-align:right;font-weight:600;font-variant-numeric:tabular-nums}
+.refs{margin:18px 0 7px}
+.sources{display:flex;gap:8px 14px;flex-wrap:wrap;font-size:13px}
+.back{display:none}
+#pilot{border-top:1px solid var(--line);margin-bottom:52px}
+#pilot p{max-width:770px;color:var(--quiet);margin:14px 0}
+details{border-top:1px solid var(--line);margin-top:16px}
+summary{cursor:pointer;padding:12px 0 0;font-weight:600}
+summary small{color:var(--quiet);font-weight:400;margin-left:12px}
+.qrow{display:grid;grid-template-columns:1fr 2fr auto;gap:18px;font-size:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+#queue{margin-top:12px}
+footer{border-top:1px solid var(--line);padding:20px 0;margin-bottom:12px}
+@media(max-width:790px){
+  .work{grid-template-columns:1fr;margin-top:22px;gap:16px}
+  .back{display:block;margin:18px 0 0}
+  .qrow{grid-template-columns:1fr;gap:3px}
+  #windows button{min-height:44px}
+  .eyebrow{margin-top:32px}
+}
+@media(max-width:530px){
+  .nav{gap:12px;font-size:12px}
+  header{padding:15px 0;gap:10px}
+  .brand{font-size:19px;gap:6px}
+  .brand svg{width:26px}
+  #tabs{justify-content:space-between;gap:3px}
+  #tabs button{font-size:clamp(11px,3.15vw,14px)}
+  .row{padding:14px 10px}
+  .stats{font-size:12px}
+  .title{font-size:15px}
+  .meta{font-size:10px}
+  #windows{gap:3px}
+  #windows button{font-size:12px}
+}
+</style>
+</head>
+<body>
+<header>
+  <a href="#main" class="brand"><svg width="34" height="29" viewBox="0 0 34 29" aria-hidden="true"><rect x="1" y="2" width="32" height="23" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 14h5l4-8 5 15 4-7h6" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/></svg>Called It?</a>
+  <div class="nav"><a href="#pilot">Episode sample</a><a href="#rules">Method</a></div>
+</header>
+<main id="main">
+  <div class="eyebrow">01 &nbsp; / &nbsp; Television &nbsp; + &nbsp; hindsight</div>
+  <h1>Did they call it<span>?</span></h1>
+  <p class="lede">Nine claims from four animated shows. Change the time limit, inspect the evidence and see which jokes aged surprisingly well.</p>
+  <noscript>Enable JavaScript to adjust the window and read individual cases.</noscript>
+  <nav id="tabs" aria-label="Case groups"></nav>
+  <div class="work">
+    <section id="panel" aria-label="Case list">
+      <div id="controls">
+        <div class="label">Years after broadcast</div>
+        <div id="windows" role="group" aria-label="Years after broadcast"></div>
+      </div>
+      <div id="summary" aria-live="polite"></div>
+      <div id="rows"></div>
+      <p id="caption" class="fine"></p>
+    </section>
+    <aside id="detail" aria-label="Selected case" tabindex="-1"></aside>
+  </div>
+  <section id="pilot">
+    <div class="eyebrow">02 &nbsp; / &nbsp; The episode sample</div>
+    <h2>What about the misses?</h2>
+    <p>The gallery starts with interesting claims. This pilot starts with eight randomly selected episodes, one per show for each of two years. Every episode stays in the sample, even when it yields zero predictions.</p>
+    <details><summary>View the eight episodes <small>Review pending</small></summary>
+      <div id="queue"></div>
+      <p class="fine">Episode data adapted from TVmaze under <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer" target="_blank">CC BY-SA</a>. The source links show each selection’s episode list. Dates use US broadcast order.</p>
+    </details>
+    <details id="rules"><summary>How the scoring works</summary>
+      <p><b>Event.</b> A match requires the specified outcome after the original broadcast. Count a game release on launch day or a purchase at closing. A partial resemblance or an edited clip earns no credit.</p>
+      <p><b>Time limit.</b> The cutoff includes the anniversary. Any removes the time limit. Neither action changes the underlying record. A show-inspired event stays labeled as such.</p>
+      <p><b>Story date.</b> If the scene supplies a target date or implies an award cycle, grade that timing separately. An eventual match can still miss its stated date. A target beyond the cutoff can still be open.</p>
+      <p><b>Scope.</b> These are curated examples based on reporting, transcripts and event records. None has undergone a complete episode audit. The numbers describe this selection only. They cannot rank the shows or estimate forecasting skill.</p>
+    </details>
+  </section>
+</main>
+<footer><span>Called It? &nbsp; / &nbsp; v0.1.0</span><span>Evidence snapshot · Dec 20, 2026</span></footer>
+<script>
+'use strict'
+// Dates are calendar dates. Comparing validated ISO strings avoids timezone drift.
+const windows = [5, 10, 15, 20, 25, 30, null]
+
+function anniversary(date, years) {
+  const next = String(Number(date.slice(0, 4)) + years) + date.slice(4)
+  // Feb 28 is the anniversary in non-leap years.
+  return new Date(next).toISOString().slice(0, 10) === next ? next : next.slice(0, 8) + '28'
+}
+
+function days(start, end) {
+  return Math.round((Date.parse(end) - Date.parse(start)) / 86400000)
+}
+
+function elapsed(start, end) {
+  let years = Number(end.slice(0, 4)) - Number(start.slice(0, 4))
+  if (anniversary(start, years) > end) years--
+  const remainder = days(anniversary(start, years), end)
+  return [years ? years + 'y' : '', remainder || !years ? remainder + 'd' : ''].filter(Boolean).join(' ')
+}
+
+function assess(row, years, asOf) {
+  if (!windows.includes(years)) throw Error('Unknown observation window')
+  const cutoff = years === null ? null : anniversary(row.aired, years)
+  const observed = Boolean(row.event && row.event > row.aired && row.event <= asOf)
+  const realized = row.outcome === 'realized' && observed
+  const included = realized && (!cutoff || row.event <= cutoff)
+  const { target } = row
+  let timing = 'Undated'
+  if (target) {
+    if (realized) {
+      timing = row.event < target.from ? 'Early' : row.event > target.to ? 'Late' : 'On target'
+    } else {
+      timing = target.to < asOf ? 'Review due' : 'Open'
+    }
+  }
+  return {cutoff, included, realized, timing,
+    targetBeyond: Boolean(target && cutoff && target.from > cutoff)}
+}
+
+const data = {"asOf":"2026-12-20","collection":"Curated examples","review":"Source review only. No complete episode audits.","cases":[{"id":"fox","show":"The Simpsons","episode":"S10E05","name":"When You Dish Upon a Star","aired":"1998-11-08","kind":"Sight gag","title":"Disney owns the Fox film studio","outcome":"realized","event":"2019-03-20","target":null,"scene":"A studio sign places 20th Century Fox under Disney. The sign gives no deadline.","note":"Disney announced its agreement on December 14, 2017. The purchase closed on March 20, 2019. Ownership is the test, so the closing date counts. The deal included the film studio and excluded several other Fox businesses.","rule":"Disney must take ownership of the studio. An announced deal alone is insufficient.","sources":[{"label":"Apple TV · episode","url":"https://tv.apple.com/us/episode/when-you-dish-upon-a-star/umc.cmc.642x5ml6ownffeetc5c92o0bp?showId=umc.cmc.1kfo3z1jtaj8ff6wsh9cvxbwu"},{"label":"CBS · sign","url":"https://www.cbsnews.com/pittsburgh/news/the-simpsons-predicted-disney-would-buy-fox/"},{"label":"Disney · agreement","url":"https://investors.thewaltdisneycompany.com/news/news-details/2017/The-Walt-Disney-Company-To-Acquire-Twenty-First-Century-Fox-Inc--After-Spinoff-Of-Certain-Businesses-For-52-4-Billion-In-Stock-12-14-2017/default.aspx"},{"label":"SEC · closing","url":"https://www.sec.gov/Archives/edgar/data/1744489/000174448921000220/dis-20211002.htm"}],"short":"Disney buys the Fox studio"},{"id":"kitty","show":"South Park","episode":"S10E08","name":"Make Love, Not Warcraft","aired":"2006-10-04","kind":"Fictional title","title":"Hello Kitty Island Adventure becomes a real game","outcome":"realized","event":"2023-07-28","target":null,"scene":"When the boys start talking about World of Warcraft, Butters names the game he plays instead.","note":"Apple Arcade released a game with the exact title. An earlier April Fools announcement falls short. The developer denies an affiliation with South Park. A name match alone tells us little about inspiration.","rule":"A playable game must be publicly released under that exact title.","sources":[{"label":"South Park · episode","url":"https://southpark.cc.com/episodes/hk2x6r/south-park-make-love-not-warcraft-season-10-ep-8"},{"label":"Daily Dot · dialogue","url":"https://dailydot.com/hello-kitty-island-adventure-south-park-real-game"},{"label":"Apple · release","url":"https://www.apple.com/newsroom/2023/07/join-hello-kitty-and-friends-on-a-charming-island-adventure-on-apple-arcade/"},{"label":"VICE · interview","url":"https://www.vice.com/en/article/logan-beru-director-of-marketing-dishes-on-hello-kitty-island-adventure-and-how-it-became-a-cozy-game-icon-interview/"}],"short":"Hello Kitty Island Adventure"},{"id":"nobel","show":"The Simpsons","episode":"S22E01","name":"Elementary School Musical","aired":"2010-09-26","kind":"Prize pool","title":"Milhouse picks Bengt Holmström","outcome":"realized","event":"2016-10-10","target":{"from":"2010-10-11","to":"2010-10-11","label":"2010 award cycle","basis":"Inferred from the episode’s betting pool"},"scene":"Milhouse’s pick for the economics prize appears on a betting sheet as the children wait for the awards.","note":"Diamond, Mortensen and Pissarides won in 2010. Holmström shared the prize with Oliver Hart in 2016. The name is a match. Interpreting the bet as a pick for the upcoming awards gives it a separate timing miss.","rule":"Holmström must win or share the economics prize. Grade the 2010 pool separately from an eventual win.","sources":[{"label":"Rotten Tomatoes · date","url":"https://www.rottentomatoes.com/tv/the_simpsons/s22/e01"},{"label":"Boston Globe · scene","url":"https://www.bostonglobe.com/metro/2016/10/11/simpsons-character-milhouse-predicted-mit-professor-bengt-holmstrom-would-win-nobel/DO33f8GZTIqArzyKgBprCJ/story.html"},{"label":"Academy · 2010","url":"https://www.nobelprize.org/uploads/2018/06/press-12.pdf#page=1"},{"label":"Academy · 2016","url":"https://www.nobelprize.org/uploads/2018/06/press-37.pdf#page=1"}],"short":"Holmström wins the prize"},{"id":"football","show":"The Simpsons","episode":"S03E14","name":"Lisa the Greek","aired":"1992-01-23","kind":"Game pick","title":"Washington wins Super Bowl XXVI","outcome":"realized","event":"1992-01-26","target":{"from":"1992-01-26","to":"1992-01-26","label":"Super Bowl XXVI","basis":"The game identifies the date"},"scene":"Lisa ties the outcome of the Washington versus Buffalo game to her feelings about her dad.","note":"Three days after the original broadcast, Washington defeated Buffalo 37 to 24. This case concerns only that game. The teams were known, so a right pick here has a different baseline from a distant acquisition.","rule":"Washington must beat Buffalo in Super Bowl XXVI. A different season cannot substitute.","sources":[{"label":"TIME · scene and date","url":"https://time.com/5510210/simpsons-super-bowl-predictions/"},{"label":"Wikisimpsons · episode","url":"https://simpsonswiki.com/wiki/Lisa_the_Greek"},{"label":"NFL · result","url":"https://www.nfl.com/photos/best-of-the-super-bowl-09000d5d8184d0f0"}],"short":"Super Bowl XXVI"},{"id":"lso","show":"The Simpsons","episode":"S07E24","name":"Homerpalooza","aired":"1996-05-19","kind":"Show-inspired event","title":"Cypress Hill performs with the London Symphony Orchestra","outcome":"realized","event":"2024-07-10","target":null,"scene":"Cypress Hill and the London Symphony Orchestra wind up on the same bill.","note":"The two acts played together at London’s Royal Albert Hall. The episode helped inspire the concert. It belongs in an archive of things that happened, with a clear flag for influence.","rule":"The named group and orchestra must perform together at a real concert.","sources":[{"label":"Rotten Tomatoes · date","url":"https://www.rottentomatoes.com/tv/the_simpsons/s07/e24"},{"label":"ABC · inspiration","url":"https://www.abc.net.au/news/2024-07-11/cypress-hill-london-symphony-orchestra-concert-the-simpsons/104086744"},{"label":"Royal Albert Hall · concert","url":"https://catalogue.royalalberthall.com/Record.aspx?id=Work13246&src=CalmView.Works"},{"label":"Cypress Hill · recap","url":"https://cypresshill.com/2024/07/11/a-simpsons-joke-comes-true-for-cypress-hill/"}],"short":"Cypress Hill with the LSO"},{"id":"oil","show":"Futurama","episode":"S03E13","name":"Bendin’ in the Wind","aired":"2001-04-22","kind":"Dated dialogue","title":"Petroleum reserves run dry in 2038","outcome":"open","event":null,"target":{"from":"2038-01-01","to":"2038-12-31","label":"During 2038","basis":"Year stated in dialogue"},"scene":"While Fry tries to start an old van, the dialogue dates the exhaustion of petroleum reserves to 2038.","note":"A Reddit timeline says 2028. Two transcripts agree on 2038. Keep the forecast open even though its 20-year comparison window closed in 2021. Direct footage and a timestamp are still needed.","rule":"Use global proved crude oil reserves as a proxy. Require positive reserves at the start of 2038 and documented exhaustion that year. Continued production from reserves after 2038 weighs against a literal reading. Missing data stays unresolved.","sources":[{"label":"Reddit · lead","url":"https://www.reddit.com/r/cartoons/comments/1qba1lc/in_cartoons_what_are_examples_of_upcoming_dates/"},{"label":"Rotten Tomatoes · date","url":"https://www.rottentomatoes.com/tv/futurama/s03/e13"},{"label":"IMSDb · transcript","url":"https://imsdb.com/transcripts/Futurama-Bendin%27-In-The-Wind.html"},{"label":"Forever Dreaming · transcript","url":"https://transcripts.foreverdreaming.org/viewtopic.php?t=62358"}]},{"id":"mars","show":"The Simpsons","episode":"S27E16","name":"The Marge-ian Chronicles","aired":"2016-03-13","kind":"Flash-forward","title":"People live on Mars in 2051","outcome":"open","event":null,"target":{"from":"2051-01-01","to":"2051-12-31","label":"During 2051","basis":"Story year inferred from the flash-forward"},"scene":"An earlier Mars launch falls through. A flash-forward later shows people living on Mars.","note":"The fictional mission plan and the later scene are different claims. The displayed target here is the year of habitation. An earlier landing alone would leave that question open.","rule":"Require independent confirmation that people reside in a surface habitat on Mars during 2051. A flyby, a plan or a robotic mission does not qualify.","sources":[{"label":"Rotten Tomatoes · date","url":"https://www.rottentomatoes.com/tv/the_simpsons/s27/e16"},{"label":"Wikisimpsons · plot","url":"https://simpsonswiki.com/wiki/The_Marge-ian_Chronicles"},{"label":"WatchMojo · flash-forward","url":"https://www.watchmojo.com/articles/top-10-simpsons-predictions-that-havent-come-true-yet"},{"label":"NASA · Mars","url":"https://science.nasa.gov/mars/"}]},{"id":"dart","show":"Futurama","episode":"S01E08","name":"A Big Piece of Garbage","aired":"1999-05-11","kind":"Loose analogy","title":"A collision deflects a threat in space","outcome":"partial","event":"2022-09-26","target":null,"scene":"A second ball of garbage is fired at an incoming mass of waste to divert it from Earth.","note":"NASA’s DART spacecraft altered the orbit of Dimorphos. It was a controlled test on a harmless asteroid moonlet. The shared mechanism makes a good analogy, but the target, threat and projectile differ.","rule":"For the literal gag, require an incoming mass of waste to be diverted with another mass of waste. DART serves only as a comparison.","sources":[{"label":"Rotten Tomatoes · date","url":"https://www.rottentomatoes.com/tv/futurama/s01/e08"},{"label":"Episode synopsis","url":"https://en.wikipedia.org/wiki/A_Big_Piece_of_Garbage"},{"label":"NASA · impact","url":"https://science.nasa.gov/mission/Dart/"},{"label":"NASA · result","url":"https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/"},{"label":"NASA · threat status","url":"https://science.nasa.gov/planetary-defense-dart/"}]},{"id":"marathon","show":"Family Guy","episode":"S11E16","name":"Turban Cowboy","aired":"2013-03-17","kind":"Altered clip","title":"A supposed Boston Marathon prediction","outcome":"excluded","event":null,"target":null,"scene":"A circulating edit joins a marathon scene to a separate explosion scene.","note":"Reporting on the original episode confirms the scenes were unrelated. Combining them created the alleged prediction. The case remains visible for fact-checking and never earns credit.","rule":"The original broadcast would need to depict a bombing at that race in a single connected sequence.","sources":[{"label":"Apple TV · episode","url":"https://tv.apple.com/us/episode/turban-cowboy/umc.cmc.4959ysegloxb0xph1myn3nd00?showId=umc.cmc.19tw0rz87wtuskutsuzcqo8z9"},{"label":"AP via CBS · edit","url":"https://www.cbsnews.com/news/fox-pulls-family-guy-episode-that-depicts-deaths-at-boston-marathon/"}]}],"queue":[{"show":"The Simpsons","episode":"S11E21","aired":"2000-05-14","name":"It's a Mad, Mad, Mad, Mad Marge","url":"https://www.tvmaze.com/seasons/322/the-simpsons-season-11/episodes","poolSize":21},{"show":"The Simpsons","episode":"S12E18","aired":"2001-04-29","name":"Trilogy of Error","url":"https://www.tvmaze.com/seasons/323/the-simpsons-season-12/episodes","poolSize":19},{"show":"South Park","episode":"S04E08","aired":"2000-07-12","name":"Something You Can Do with Your Finger (a.k.a. Fingerbang)","url":"https://www.tvmaze.com/shows/112/south-park/episodes","poolSize":18},{"show":"South Park","episode":"S05E04","aired":"2001-07-11","name":"Scott Tenorman Must Die","url":"https://www.tvmaze.com/shows/112/south-park/episodes","poolSize":14},{"show":"Family Guy","episode":"S02E15","aired":"2000-06-13","name":"Dammit Janet","url":"https://www.tvmaze.com/seasons/339/family-guy-season-2/episodes","poolSize":18},{"show":"Family Guy","episode":"S03E09","aired":"2001-09-05","name":"Mr. Saturday Knight","url":"https://www.tvmaze.com/seasons/340/family-guy-season-3/episodes","poolSize":16},{"show":"Futurama","episode":"S02E09","aired":"2000-02-06","name":"Why Must I Be a Crustacean in Love","url":"https://www.tvmaze.com/shows/538/futurama/episodes","poolSize":15},{"show":"Futurama","episode":"S03E07","aired":"2001-02-18","name":"The Day the Earth Stood Stupid","url":"https://www.tvmaze.com/shows/538/futurama/episodes","poolSize":14}]}
+// The builder provides "data" and the shared date functions above this script.
+const byId = id => document.getElementById(id)
+const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;')
+  .replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
+const date = value => new Date(value).toLocaleDateString('en-US', {
+  year:'numeric', month:'short', day:'numeric', timeZone:'UTC'
+})
+const link = (url, label) =>
+  '<a rel="noopener noreferrer" target="_blank" href="' + esc(url) + '">' + esc(label) + ' ↗</a>'
+const chartYears = Math.max(30, ...data.cases.filter(r => r.outcome === 'realized')
+  .map(r => Math.ceil(days(r.aired, r.event) / 365.25 / 5) * 5))
+const groups = [
+  {name:'Realized', items:data.cases.filter(r => r.outcome === 'realized')},
+  {name:'Watchlist', items:data.cases.filter(r => r.outcome === 'open')},
+  {name:'Fact checks', items:data.cases.filter(r => ['partial','excluded'].includes(r.outcome))}
+]
+let group = 0
+let selected = groups[0].items[0]
+let period = 20
+
+function buttons(id, labels, pick) {
+  const items = labels.map((label, index) => {
+    const btn = document.createElement('button')
+    btn.textContent = label
+    btn.type = 'button'
+    btn.addEventListener('click', () => pick(index))
+    byId(id).append(btn)
+    return btn
+  })
+  return current => items.forEach((b,i) => b.setAttribute('aria-pressed', String(i === current)))
+}
+const setTab = buttons('tabs', groups.map(g => g.name + '  ·  ' + g.items.length), i => {
+  if (group === i) return
+  group = i
+  selected = groups[i].items[0]
+  render()
+})
+const setWindow = buttons('windows', windows.map(w => w === null ? 'Any' : w + 'y'), i => {
+  period = windows[i]
+  render()
+})
+
+function render() {
+  setTab(group)
+  setWindow(windows.indexOf(period))
+  const items = groups[group].items
+  const realized = group === 0
+  byId('controls').hidden = group === 2
+  const matches = items.filter(r => assess(r,period,data.asOf).included).length
+  const scope = period === null ? 'with no time limit' : 'within ' + period + ' years'
+  byId('summary').textContent = [
+    matches + ' of ' + items.length + ' events happened ' + scope,
+    items.length + ' dates to watch',
+    'Why these two claims fall short'
+  ][group]
+  byId('caption').textContent = [
+    'Each line spans ' + chartYears + ' years from broadcast. The vertical mark shows the selected cutoff. This gallery counts eventual events separately from the dates the writers implied.',
+    'These leads were recorded before the target years. A window can close while a prediction is still open.',
+    'A partial match or an edited clip stays out of the count at every time setting.'
+  ][group]
+  if (realized && period === null) byId('caption').textContent =
+    'Each line spans ' + chartYears + ' years from broadcast. Any counts every realized event. The date implied by the scene is still graded separately.'
+  const list = byId('rows')
+  list.replaceChildren()
+  for (const r of items) {
+    const score = assess(r, period, data.asOf)
+    const btn = document.createElement('button')
+    btn.type = 'button'
+    btn.dataset.id = r.id
+    btn.setAttribute('aria-controls','detail')
+    const isOpen = r.outcome === 'open'
+    const status = realized ? (score.included ? 'Counted' : 'Outside') :
+      isOpen ? r.target.from.slice(0,4) : r.outcome === 'partial' ? 'Partial' : 'Excluded'
+    const meta = r.show + '  /  ' + r.episode
+    const wait = realized ? elapsed(r.aired, r.event) : ''
+    btn.className = 'row ' + (realized && !score.included ? 'late' : '')
+    btn.innerHTML = '<span class="rowtext"><span class="meta">' + esc(meta) + '</span>' +
+      '<span class="title">' + esc(r.title) + '</span></span>' +
+      '<span class="stats">' + esc(wait) + '<span>' + status + '</span></span>'
+    if (realized) {
+      const end = days(r.aired, anniversary(r.aired, chartYears))
+      const percent = (d) => 100 * days(r.aired,d) / end + '%'
+      btn.innerHTML += '<span class="track" aria-hidden="true"><i style="width:' + percent(r.event) +
+        '"></i>' + (score.cutoff ? '<b style="left:' + percent(score.cutoff) + '"></b>' : '') + '</span>'
+    }
+    btn.addEventListener('click', () => {
+      selected = r
+      detail()
+      if (window.matchMedia('(max-width: 790px)').matches) {
+        byId('detail').focus({preventScroll:true})
+        byId('detail').scrollIntoView({block:'start'})
+      }
+    })
+    list.append(btn)
+  }
+  detail()
+}
+
+function detail() {
+  const r = selected
+  for (const btn of byId('rows').children) {
+    btn.setAttribute('aria-pressed', String(btn.dataset.id === r.id))
+  }
+  const s = assess(r,period,data.asOf)
+  const info = []
+  info.push(['Broadcast',date(r.aired)])
+  if (r.target) info.push(['Story target',r.target.label])
+  if (s.realized) info.push(['Realized',date(r.event)])
+  if (r.outcome === 'partial') info.push(['Comparison only',date(r.event)])
+  if (s.realized || r.outcome === 'open') {
+    info.push(['Window ends',s.cutoff ? date(s.cutoff) : 'No limit'])
+    if (s.realized) {
+      info.push(['Window result',s.included ? 'Counted' :
+        days(s.cutoff,r.event).toLocaleString('en-US') + ' days beyond cutoff'])
+    } else if (s.targetBeyond) info.push(['Window result','Target beyond cutoff'])
+    else info.push(['Window result','Awaiting outcome'])
+    if (r.target) info.push(['Story timing',s.timing])
+  }
+  const tag = r.outcome === 'open' ? 'Open' : r.outcome === 'excluded' ?
+    'Excluded' : r.outcome === 'partial' ? 'Partial' : 'Realized'
+  byId('detail').innerHTML =
+    '<div class="meta">' + tag + ' &nbsp; / &nbsp; ' + esc(r.kind) + '</div>' +
+    '<h2>' + esc(r.title) + '</h2><p class="episode">' + esc(r.show + ' · ' + r.episode + ' · ' + r.name) + '</p>' +
+    '<p>' + esc(r.scene) + '</p><dl>' +
+    info.map(([key,value]) => '<div><dt>' + esc(key) + '</dt><dd>' + esc(value) + '</dd></div>').join('') +
+    '</dl>' + (r.target ? '<div class="fine">' + esc(r.target.basis) + '.</div>' : '') +
+    '<p>' + esc(r.note) + '</p><details><summary>What counts?</summary><p>' + esc(r.rule) + '</p></details>' +
+    '<div class="label refs">Evidence</div><div class="sources">' +
+    r.sources.map(x => link(x.url,x.label)).join('') + '</div><a class="back" href="#tabs">↑ Back to cases</a>'
+}
+byId('queue').innerHTML = data.queue.map(row => '<div class="qrow"><b>' +
+  esc(row.show + ' · ' + row.episode) + '</b>' + link(row.url,row.name) +
+  '<span>' + date(row.aired) + '</span></div>').join('')
+document.querySelector('a[href="#rules"]').addEventListener('click', () => {byId('rules').open = true})
+render()
+
+</script>
+</body></html>
