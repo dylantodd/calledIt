@@ -32,6 +32,8 @@ One episode per show-year gives each stratum equal weight. The draw is a test of
 
 ### Pass 1 · Find claims
 
+Use the [screening guide](screening.md) to prioritize scenes. Keep screening priority, historical probability and the eventual verdict separate. A predictable event still qualifies if it meets the criteria. Record the evidence for its difficulty independently.
+
 Record actual reviewed minutes in [the log](../data/review.csv). Review captions and the full visual track. Pause on signs, tickers, calendars, lists, product names and jumps in time. A transcript alone misses visual jokes. Mark partial coverage. An unreviewed episode cannot receive a zero.
 
 An assistant can make the first pass over an available caption file. Save candidate notes and evidence locators. Keep the underlying media out of the repository.

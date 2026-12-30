@@ -4,7 +4,7 @@
 
 A small, reproducible study of predictions in *The Simpsons*, *South Park*, *Family Guy* and *Futurama*. Start with a joke, check the dates and try changing the rules.
 
-**v0.1.0** · [Interactive report](dist/index.html) · [Case data](data/cases.json) · [Method](docs/method.md) · [Episode queue](data/queue.json)
+**Gallery v0.1.0** · [Interactive report](dist/index.html) · [Case data](data/cases.json) · [Method](docs/method.md) · [Episode queue](data/queue.json)
 
 Download the repository and open `dist/index.html` in a browser. It runs offline. The source links need a connection.
 
@@ -20,11 +20,24 @@ Of the five deliberately selected events that eventually happened, **three** occ
 
 Each case has a test, a short rationale and [dated sources](data/cases.json). The report also includes two future leads, one partial resemblance and one edited clip. The nine examples come from source research. Full-episode review is pending.
 
+## Find a prediction before searching for a match
+
+**Screening preview · v0.2.0-alpha.1**. Run this from the repository root with Node.js 22 or later.
+
+```sh
+node src/screen.mjs --demo
+```
+
+Open `.local/demo.html`. Try the two timing sliders and inspect the scoreboard. The fictional clip produces five prompts, including two clues to the same scene. Export your decisions if you want to keep them.
+
+Run `node src/screen.mjs` for the eight-episode pilot. It creates `.local/inputs/` and a private report with filenames and source links. Add local captions and rerun. The [screening guide](docs/screening.md) covers transcript quality, optional local AI, on-screen text and the full roster. No real episodes have been marked reviewed.
+
 ## A pilot with a finish line
 
 | Milestone | Deliverable | Done when |
 | --- | --- | --- |
 | v0.1.0 · Gallery | Nine cases, seven window settings, a reproducible draw and an offline report | Complete. Regeneration and tests pass. |
+| v0.2.0-alpha.1 · Screening | Private queue, fictional example, decision export and timing calculator | Reproduce the demo and keep missing inputs separate from quiet tracks. |
 | v0.2.0 · Episode audit | Four review sessions, each covering one show's two episodes | All eight episodes have a review status. Preserve zeroes and missing footage. Freeze candidate criteria before searching for outcomes. |
 | v1.0.0 · Findings | A short report comparing what the episode review found with what fans listed | Publish coverage, candidate yield, unresolved records and one reproducible chart. If evidence is sparse, report that finding and close the pilot. |
 
@@ -46,12 +59,13 @@ After editing a case, run `node src/build.mjs` and commit the refreshed report, 
 | [cases.json](data/cases.json) | Event tests, dates, verdicts, sources and open leads |
 | [roster.json](data/roster.json) | Frozen frame of 135 regular US broadcasts from 2000 and 2001 |
 | [queue.json](data/queue.json) | Eight deterministic selections and their pool sizes |
+| [pilot-sources.json](data/pilot-sources.json) | US episode identifiers, alternate numbering and manual reference links |
 | [review.csv](data/review.csv) | Editable episode log. Blank counts mean unreviewed. |
 | [results.json](data/results.json) | Recomputed counts and case IDs at each window |
 | [method.md](docs/method.md) | Eligibility, sampling, evidence checks and an extraction prompt |
 
 ## Sources and tools
 
-The episode roster and selection are adapted from [TVmaze](https://www.tvmaze.com/api) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Those data remain under that license. Every row links to its listing. Changes include filtering, date normalization, episode codes and sample selection. Evidence links and original summaries take the place of redistributed scripts or footage.
+The episode roster, selection and pilot source map are adapted from [TVmaze](https://www.tvmaze.com/api) under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Those data remain under that license. Every row links to its listing. Changes include filtering, date normalization, episode codes, cross-references and sample selection. Evidence links and original summaries take the place of redistributed scripts or footage.
 
 Research and development used AI assistance. Source links, decision rules, input data and tests are included so a reader can check the work and challenge a decision.
