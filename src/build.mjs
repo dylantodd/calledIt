@@ -1,3 +1,4 @@
+import {poolFigure, poolTable} from './nobel-figure.mjs'
 import {waitChart} from './figure.mjs'
 import {readFileSync, writeFileSync, mkdirSync} from 'node:fs'
 import {fileURLToPath} from 'node:url'
@@ -10,10 +11,13 @@ const collection = JSON.parse(read('data/cases.json'))
 const roster = JSON.parse(read('data/roster.json'))
 const queue = draw(roster)
 const score = read('src/scoring.mjs').replace(/^export /gm, '')
-const app = read('src/report.js')
-const payload = JSON.stringify({...collection, queue}).replaceAll('<', '\\u003c')
+const nobel = JSON.parse(read('data/nobel.json'))
+const analysis = read('src/nobel.mjs').replace(/^export /gm, '')
+const app = [read('src/report.js'),analysis,read('src/nobel.js')].join('\n')
+const payload = JSON.stringify({...collection, queue, nobel}).replaceAll('<', '\\u003c')
 const report = read('src/template.html')
-  .replace('/* styles */', () => read('src/style.css'))
+  .replace('/* styles */', () => read('src/style.css')+'\n'+read('src/nobel.css'))
+  .replace('<!-- case study -->', () => read('src/nobel.html'))
   .replace('/* report */', () => score + '\nconst data = ' + payload + '\n' + app)
 const counts = windows.map(years => {
   const matches = collection.cases.filter(r => assess(r, years, collection.asOf).included)
@@ -27,6 +31,8 @@ function save(path, value) {
   } else writeFileSync(path, value)
 }
 save('dist/index.html', report)
+save('docs/nobel.svg', poolFigure(nobel))
+save('data/nobel-results.csv', poolTable(nobel))
 save('docs/wait.svg', waitChart(collection))
 save('data/queue.json', JSON.stringify(queue, null, 2) + '\n')
 save('data/results.json', JSON.stringify(counts, null, 2) + '\n')

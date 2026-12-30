@@ -1,0 +1,52 @@
+<section id="pool" aria-label="Nobel economics case study">
+  <div class="eyebrow">The Simpsons &nbsp; / &nbsp; S22E01 &nbsp; / &nbsp; Sept 26, 2010</div>
+  <h1>One winner. <span>Four guesses.</span></h1>
+  <p class="lede">Milhouse picked a future Nobel winner in economics. All four economics picks had appeared on public lists before the episode aired. How often would four random picks find a winner?</p>
+  <div class="experiment">
+    <section class="slip">
+      <div class="slip-head"><div class="label">Springfield &nbsp; / &nbsp; Economics</div><span class="ticket-id">№ 2201</span></div>
+      <div id="pick-list"></div>
+      <div class="score-note" id="pool-score"></div>
+      <div class="draw-box">
+        <button id="redraw" type="button"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 6h3c6 0 8 12 14 12h3m-4-4 4 4-4 4M2 18h3c2 0 3-1 5-4m4-5c2-3 3-3 5-3h3m-4-4 4 4-4 4"/></svg><span id="draw-label">Draw four names</span></button>
+        <p id="draw-result" aria-live="polite">Try a random group from the same list.</p>
+      </div>
+    </section>
+    <section class="comparison" aria-label="Compare the share with at least one winner">
+      <div class="list-control"><label for="pool-source" class="label">Comparison list</label>
+        <select id="pool-source">
+          <option value="thomson">Thomson research picks</option>
+          <option value="ladbrokes">Ladbrokes 2009 list</option>
+        </select>
+      </div>
+      <div class="plot-header">At least one winner by <output for="award-year" id="through">2016</output></div>
+      <div class="rates" aria-live="polite">
+        <div><span class="key">One pick</span><strong id="one-rate"></strong></div>
+        <div><span class="key">Four picks</span><strong id="four-rate"></strong></div>
+      </div>
+      <div id="history"></div>
+      <label class="sr-only" for="award-year">Include awards through year</label>
+      <input id="award-year" type="range" step="1" value="2016">
+      <div id="year-buttons"><button type="button" id="original">2010</button><button type="button" id="famous">2016</button><button type="button" id="latest">2026</button></div>
+      <p id="pool-counts"></p>
+    </section>
+  </div>
+  <details id="evidence"><summary>Inspect the names, math and sources</summary>
+    <div class="evidence-grid">
+      <div><h3>What was knowable?</h3>
+        <p>All four appeared in Thomson’s research picks by 2007 and on a 2009 bookmaker’s list. Both were public before broadcast. We don’t know what the writers read.</p>
+        <p>We count every economics pick on the sheet. The upcoming 2010 prize is the inferred target. Moving the slider gives the same four names more time to win.</p>
+        <h3>How the comparison works</h3>
+        <p>Remove previous winners. Count each distinct group of four once, without weighting names by price. Shared awards count for each laureate. The button samples one group for illustration.</p>
+        <p id="equation"></p>
+        <p>These are historical frequencies. They cannot tell us Holmström’s personal odds or the writers’ skill. We chose this example after learning the result.</p>
+        <div class="sources" id="evidence-links"></div>
+      </div>
+      <div><h3 id="names-heading"></h3>
+        <p id="pool-exclusions"></p>
+        <table><thead><tr><th>Economist</th><th>Listed</th><th>Won by <span id="table-year"></span></th></tr></thead>
+        <tbody id="pool-names"></tbody></table>
+      </div>
+    </div>
+  </details>
+</section>

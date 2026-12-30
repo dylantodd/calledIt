@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 328" role="img" aria-labelledby="title desc">
+<title id="title">One winner. Four guesses.</title>
+<desc id="desc">By 2016, 7 of 32 individual contenders and 23,310 of 35,960 possible groups of four had at least one economics prize winner.</desc>
+<rect width="1000" height="328" rx="18" fill="white"/>
+<path d="M18 0 H405 V328 H18 Q0 328 0 310 V18 Q0 0 18 0" fill="#152834"/>
+<g font-family="Arial,sans-serif" font-size="17" fill="#152834">
+  <text x="32" y="44" font-family="monospace" font-size="14" fill="#9cdccf" letter-spacing="1">THE SIMPSONS   /   ECONOMICS</text>
+  <text x="32" y="101" font-family="Georgia,serif" font-size="48" fill="white">One winner.</text>
+  <text x="32" y="153" font-family="Georgia,serif" font-size="48" fill="#9cdccf">Four guesses.</text>
+  <path d="M32 184 H372" stroke="#73919c" stroke-dasharray="4 4"/>
+  <text x="32" y="218" fill="white">All four picks appeared on public lists.</text>
+  <text x="32" y="249" fill="white">How often would four names from</text>
+  <text x="32" y="273" fill="white">Thomson’s list include a winner?</text>
+  <text x="445" y="36" font-weight="bold">At least one winner by 2016</text>
+  <g font-size="18" font-weight="bold">
+  <path d="M445 64 h23" stroke="#ad4229" stroke-width="3" stroke-dasharray="5 3"/>
+  <text x="476" y="70" fill="#ad4229">One pick · 21.9%</text>
+  <path d="M685 64 h23" stroke="#00675e" stroke-width="3"/>
+  <text x="716" y="70" fill="#00675e">Four picks · 64.8%</text>
+  </g>
+  <svg x="425" y="81" width="545" height="185" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 168" aria-hidden="true">
+    <g font-family="Arial,sans-serif" font-size="13" fill="#526573" text-anchor="end">
+    <text x="36" y="19">100%</text>
+      <path d="M44 15 H528" stroke="#d9e2e3" stroke-width="1"/><text x="36" y="53.5">75%</text>
+      <path d="M44 49.5 H528" stroke="#d9e2e3" stroke-width="1"/><text x="36" y="88">50%</text>
+      <path d="M44 84 H528" stroke="#d9e2e3" stroke-width="1"/><text x="36" y="122.5">25%</text>
+      <path d="M44 118.5 H528" stroke="#d9e2e3" stroke-width="1"/><text x="36" y="157">0%</text>
+      <path d="M44 153 H528" stroke="#d9e2e3" stroke-width="1"/>
+    </g>
+    <path d="M225.5 5 V159" stroke="#152834" stroke-width="1.5"/>
+    <path d="M44 153 H74.25 V120.16935483870967 H104.5 V120.16935483870967 H134.75 V93.57480533926585 H165 V82.34983314794216 H195.25 V82.34983314794216 H225.5 V63.54560622914349 H255.75 V55.77830923248054 H286 V43.07202447163516 H316.25 V43.07202447163516 H346.5 V33.593159065628484 H376.75 V33.593159065628484 H407 V33.593159065628484 H437.25 V33.593159065628484 H467.5 V33.593159065628484 H497.75 V33.593159065628484 H528 V33.593159065628484" fill="none" stroke="#00675e" stroke-width="3.5" stroke-linejoin="round" />
+      <circle cx="225.5" cy="63.54560622914349" r="6" fill="#00675e" stroke="white" stroke-width="2"/><path d="M44 153 H74.25 V144.375 H104.5 V144.375 H134.75 V135.75 H165 V131.4375 H195.25 V131.4375 H225.5 V122.8125 H255.75 V118.5 H286 V109.875 H316.25 V109.875 H346.5 V101.25 H376.75 V101.25 H407 V101.25 H437.25 V101.25 H467.5 V101.25 H497.75 V101.25 H528 V101.25" fill="none" stroke="#ad4229" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="6 4"/>
+      <circle cx="225.5" cy="122.8125" r="4" fill="#ad4229" stroke="white" stroke-width="2"/>
+    <rect x="227.5" width="304.5" y="0" height="163" fill="white" opacity=".72"/>
+  </svg>
+  <g font-size="14" text-anchor="middle" fill="#536570">
+  <text x="469" y="273">2010</text><text x="648" y="273">2016</text><text x="948" y="273">2026</text>
+  </g>
+  <text x="445" y="306" fill="#536570" font-size="15">23,310 of 35,960 groups · All combinations weighted equally</text>
+</g></svg>

@@ -1,0 +1,74 @@
+[
+  {
+    "show": "The Simpsons",
+    "episode": "S11E21",
+    "aired": "2000-05-14",
+    "name": "It's a Mad, Mad, Mad, Mad Marge",
+    "tvmaze": "https://www.tvmaze.com/episodes/5244/the-simpsons-11x21-its-a-mad-mad-mad-mad-marge",
+    "archiveNumber": "11x21",
+    "reference": "https://transcripts.foreverdreaming.org/viewtopic.php?t=22107"
+  },
+  {
+    "show": "The Simpsons",
+    "episode": "S12E18",
+    "aired": "2001-04-29",
+    "name": "Trilogy of Error",
+    "tvmaze": "https://www.tvmaze.com/episodes/5263/the-simpsons-12x18-trilogy-of-error",
+    "archiveNumber": "12x18",
+    "reference": "https://transcripts.foreverdreaming.org/viewtopic.php?t=22126"
+  },
+  {
+    "show": "South Park",
+    "episode": "S04E08",
+    "aired": "2000-07-12",
+    "name": "Something You Can Do with Your Finger (a.k.a. Fingerbang)",
+    "tvmaze": "https://www.tvmaze.com/episodes/7974/south-park-4x08-something-you-can-do-with-your-finger-aka-fingerbang",
+    "archiveNumber": "04x08",
+    "reference": "https://transcripts.foreverdreaming.org/viewtopic.php?t=47450"
+  },
+  {
+    "show": "South Park",
+    "episode": "S05E04",
+    "aired": "2001-07-11",
+    "name": "Scott Tenorman Must Die",
+    "tvmaze": "https://www.tvmaze.com/episodes/7987/south-park-5x04-scott-tenorman-must-die",
+    "archiveNumber": "05x04",
+    "reference": "https://transcripts.foreverdreaming.org/viewtopic.php?t=47520"
+  },
+  {
+    "show": "Family Guy",
+    "episode": "S02E15",
+    "aired": "2000-06-13",
+    "name": "Dammit Janet",
+    "tvmaze": "https://www.tvmaze.com/episodes/5577/family-guy-2x15-dammit-janet",
+    "archiveNumber": "02x15",
+    "reference": "https://transcripts.foreverdreaming.org/viewtopic.php?t=21151"
+  },
+  {
+    "show": "Family Guy",
+    "episode": "S03E09",
+    "aired": "2001-09-05",
+    "name": "Mr. Saturday Knight",
+    "tvmaze": "https://www.tvmaze.com/episodes/5592/family-guy-3x09-mr-saturday-knight",
+    "archiveNumber": "03x09",
+    "reference": "https://transcripts.foreverdreaming.org/viewtopic.php?t=21166"
+  },
+  {
+    "show": "Futurama",
+    "episode": "S02E09",
+    "aired": "2000-02-06",
+    "name": "Why Must I Be a Crustacean in Love",
+    "tvmaze": "https://www.tvmaze.com/episodes/49305/futurama-2x09-why-must-i-be-a-crustacean-in-love",
+    "archiveNumber": "02x05",
+    "reference": "https://transcripts.foreverdreaming.org/viewtopic.php?t=61710"
+  },
+  {
+    "show": "Futurama",
+    "episode": "S03E07",
+    "aired": "2001-02-18",
+    "name": "The Day the Earth Stood Stupid",
+    "tvmaze": "https://www.tvmaze.com/episodes/49323/futurama-3x07-the-day-the-earth-stood-stupid",
+    "archiveNumber": "03x07",
+    "reference": "https://transcripts.foreverdreaming.org/viewtopic.php?t=62352"
+  }
+]
