@@ -53,3 +53,25 @@ test('watchlist and fact-check controls preserve the distinctions between claims
   assert(!ui.controls.hidden)
   assert.match(ui.summary.textContent,/5 of 5/)
 })
+
+test('Nobel controls change the comparison without changing the gallery or the original bet', () => {
+  const ui = setup()
+  const gallery = ui.summary.textContent
+  assert.equal(ui['one-rate'].textContent,'21.9%')
+  assert.equal(ui['four-rate'].textContent,'64.8%')
+  ui.original.click()
+  assert.equal(ui['four-rate'].textContent,'0.0%')
+  assert.match(ui['pool-score'].textContent,/0 of 4/)
+  ui.redraw.click()
+  assert.match(ui['draw-result'].innerHTML,/0 of 4 won by 2010/)
+  ui['pool-source'].value = 'ladbrokes'
+  ui['pool-source'].change()
+  assert.equal(ui['four-rate'].textContent,'36.0%')
+  assert.match(ui['draw-result'].innerHTML,/Try a random/)
+  ui.famous.click()
+  assert.equal(ui['four-rate'].textContent,'85.9%')
+  assert.match(ui['pool-score'].textContent,/1 of 4/)
+  ui.latest.click()
+  assert.equal(ui['four-rate'].textContent,'95.0%')
+  assert.equal(ui.summary.textContent,gallery)
+})

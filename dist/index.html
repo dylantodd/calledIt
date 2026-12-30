@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Called It? | A field guide to TV predictions</title>
-<meta name="description" content="Explore nine TV predictions, change the time limit, and check the evidence from four animated series.">
+<meta name="description" content="Test the famous Simpsons Nobel pick against two public lists, then explore nine TV claims from four animated series.">
 <style>:root{--paper:#f7f8f6;--ink:#152834;--quiet:#536570;--sea:#03685f;--rust:#ad4229;--line:#cbd5d6;--blue:#e6eef0;--mono:ui-monospace,'Cascadia Mono',Consolas,monospace}
 *{box-sizing:border-box}
 html{scroll-padding-top:20px}
@@ -94,16 +94,138 @@ footer{border-top:1px solid var(--line);padding:20px 0;margin-bottom:12px}
   #windows{gap:3px}
   #windows button{font-size:12px}
 }
+
+#pool{border-bottom:1px solid var(--line);padding-bottom:28px}
+#pool .lede{max-width:825px}
+.experiment{display:grid;grid-template-columns:.91fr 1.25fr;gap:clamp(20px,3.2vw,43px);margin:28px 0}
+.experiment>section{min-width:0;border-radius:14px;padding:clamp(18px,2.3vw,30px)}
+.slip{background:var(--ink);color:white;display:flex;flex-direction:column}
+.slip-head,.list-control,.rates{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.slip .label,.ticket-id{color:#9cdccf;font:600 12px var(--mono)}
+.ticket-id{letter-spacing:.1em;white-space:nowrap}
+.slip-head{padding-bottom:20px;border-bottom:1px dashed #73919c}
+.pick{display:grid;grid-template-columns:21fr 55fr 21fr;align-items:center;gap:5px;padding:15px 0;border-bottom:1px solid #334955}
+.pick small,.pick span{font-size:13px;color:#c3d2d9}
+.pick span{font:12px var(--mono);text-align:right;white-space:nowrap}
+.pick b{font-size:clamp(14px,1.45vw,18px);font-weight:500;letter-spacing:-.02em}
+.won b,.won span{color:#80ebce;font-weight:700}
+.score-note{font-size:15px;margin:18px 0;color:#e4edf0}
+.draw-box{margin-top:auto;border-top:1px dashed #73919c;padding-top:18px}
+#redraw{background:#a0e5d9;color:#102a34;font-weight:700;border-radius:7px;padding:11px 16px;display:flex;align-items:center;gap:10px}
+#redraw:hover{background:#c1f9ee}
+#draw-result{font-size:13px;color:#c3d2d9;line-height:1.4;min-height:37px;margin-top:10px}
+#draw-result strong{color:#fff;display:block}
+.comparison{background:#fff;border:1px solid var(--line)}
+.list-control select{font:600 14px Arial,sans-serif;color:var(--ink);background:var(--paper);padding:10px;border:1px solid var(--line);border-radius:6px;max-width:100%}
+.plot-header{margin:17px 0 12px;font:clamp(22px,2.1vw,28px) Georgia,serif;letter-spacing:-.035em}
+#through{color:var(--sea)}
+.rates{justify-content:flex-start;gap:clamp(30px,5vw,80px);margin-bottom:12px}
+.rates>div{color:var(--rust)}
+.rates>div+div{color:var(--sea)}
+.key{display:flex;align-items:center;gap:7px;font-weight:600;font-size:14px}
+.key:before{content:"";width:19px;border-top:3px dashed}
+.rates>div+div .key:before{border-top-style:solid}
+.rates strong{display:block;font-size:clamp(32px,3.4vw,45px);letter-spacing:-.055em;line-height:1.13;font-variant-numeric:tabular-nums}
+#history svg{display:block;width:100%}
+#history svg text{font-variant-numeric:tabular-nums}
+#award-year{accent-color:var(--sea);display:block;cursor:pointer;width:calc(88% + 16px);margin:0 0 0 calc(8% - 8px);height:28px}
+#year-buttons{position:relative;margin:0 4% 6px 8%;height:28px}
+#year-buttons button{position:absolute;font:600 13px var(--mono);color:var(--quiet);padding:5px;transform:translateX(-50%)}
+#year-buttons button:hover{color:var(--sea);text-decoration:underline}
+#famous{left:37.5%}
+#latest{left:100%}
+#pool-counts{font-size:14px;color:var(--quiet);line-height:1.45}
+#pool-counts b{color:var(--ink)}
+#evidence summary{font-size:14px}
+.evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:4vw;font-size:14px}
+.evidence-grid p{margin:10px 0}
+.evidence-grid table{border-collapse:collapse;width:100%}
+.evidence-grid th,.evidence-grid td{text-align:left;padding:6px 3px;border-bottom:1px solid var(--line)}
+.evidence-grid td:last-child,.evidence-grid th:last-child{text-align:right}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:950px){.list-control{flex-wrap:wrap}.pick small{font-size:12px}.pick span{font-size:11px}}
+@media(max-width:790px){
+  .experiment,.evidence-grid{grid-template-columns:1fr;gap:16px}
+  .experiment{margin-top:20px}
+  .comparison{grid-row:1}
+  .pick{padding:12px 0}
+  .pick b{font-size:16px}
+  #pool .eyebrow{font-size:10px;margin-top:24px}
+}
+@media(max-width:480px){
+  .list-control select{width:100%}
+  .key{font-size:13px}
+  #pool .eyebrow{letter-spacing:.02em}
+  #pool h1{font-size:clamp(37px,10.8vw,47px)}
+  #pool-counts{font-size:13px}
+  #history svg text{font-size:16px;letter-spacing:-.6px}
+  .pick b{font-size:14px}
+  .evidence-grid table{font-size:12px}
+  .slip .label,.ticket-id{font-size:10px}
+}
 </style>
 </head>
 <body>
 <header>
   <a href="#main" class="brand"><svg width="34" height="29" viewBox="0 0 34 29" aria-hidden="true"><rect x="1" y="2" width="32" height="23" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 14h5l4-8 5 15 4-7h6" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round"/></svg>Called It?</a>
-  <div class="nav"><a href="#pilot">Episode sample</a><a href="#rules">Method</a></div>
+  <div class="nav"><a href="#gallery">Gallery</a><a href="#pilot">Pilot</a><a href="#rules">Method</a></div>
 </header>
 <main id="main">
-  <div class="eyebrow">01 &nbsp; / &nbsp; Television &nbsp; + &nbsp; hindsight</div>
-  <h1>Did they call it<span>?</span></h1>
+  <section id="pool" aria-label="Nobel economics case study">
+  <div class="eyebrow">The Simpsons &nbsp; / &nbsp; S22E01 &nbsp; / &nbsp; Sept 26, 2010</div>
+  <h1>One winner. <span>Four guesses.</span></h1>
+  <p class="lede">Milhouse picked a future Nobel winner in economics. All four economics picks had appeared on public lists before the episode aired. How often would four random picks find a winner?</p>
+  <div class="experiment">
+    <section class="slip">
+      <div class="slip-head"><div class="label">Springfield &nbsp; / &nbsp; Economics</div><span class="ticket-id">№ 2201</span></div>
+      <div id="pick-list"></div>
+      <div class="score-note" id="pool-score"></div>
+      <div class="draw-box">
+        <button id="redraw" type="button"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 6h3c6 0 8 12 14 12h3m-4-4 4 4-4 4M2 18h3c2 0 3-1 5-4m4-5c2-3 3-3 5-3h3m-4-4 4 4-4 4"/></svg><span id="draw-label">Draw four names</span></button>
+        <p id="draw-result" aria-live="polite">Try a random group from the same list.</p>
+      </div>
+    </section>
+    <section class="comparison" aria-label="Compare the share with at least one winner">
+      <div class="list-control"><label for="pool-source" class="label">Comparison list</label>
+        <select id="pool-source">
+          <option value="thomson">Thomson research picks</option>
+          <option value="ladbrokes">Ladbrokes 2009 list</option>
+        </select>
+      </div>
+      <div class="plot-header">At least one winner by <output for="award-year" id="through">2016</output></div>
+      <div class="rates" aria-live="polite">
+        <div><span class="key">One pick</span><strong id="one-rate"></strong></div>
+        <div><span class="key">Four picks</span><strong id="four-rate"></strong></div>
+      </div>
+      <div id="history"></div>
+      <label class="sr-only" for="award-year">Include awards through year</label>
+      <input id="award-year" type="range" step="1" value="2016">
+      <div id="year-buttons"><button type="button" id="original">2010</button><button type="button" id="famous">2016</button><button type="button" id="latest">2026</button></div>
+      <p id="pool-counts"></p>
+    </section>
+  </div>
+  <details id="evidence"><summary>Inspect the names, math and sources</summary>
+    <div class="evidence-grid">
+      <div><h3>What was knowable?</h3>
+        <p>All four appeared in Thomson’s research picks by 2007 and on a 2009 bookmaker’s list. Both were public before broadcast. We don’t know what the writers read.</p>
+        <p>We count every economics pick on the sheet. The upcoming 2010 prize is the inferred target. Moving the slider gives the same four names more time to win.</p>
+        <h3>How the comparison works</h3>
+        <p>Remove previous winners. Count each distinct group of four once, without weighting names by price. Shared awards count for each laureate. The button samples one group for illustration.</p>
+        <p id="equation"></p>
+        <p>These are historical frequencies. They cannot tell us Holmström’s personal odds or the writers’ skill. We chose this example after learning the result.</p>
+        <div class="sources" id="evidence-links"></div>
+      </div>
+      <div><h3 id="names-heading"></h3>
+        <p id="pool-exclusions"></p>
+        <table><thead><tr><th>Economist</th><th>Listed</th><th>Won by <span id="table-year"></span></th></tr></thead>
+        <tbody id="pool-names"></tbody></table>
+      </div>
+    </div>
+  </details>
+</section>
+
+  <div id="gallery" class="eyebrow">The gallery &nbsp; / &nbsp; Television &nbsp; + &nbsp; hindsight</div>
+  <h2>Did they call it?</h2>
   <p class="lede">Nine claims from four animated shows. Change the time limit, inspect the evidence and see which jokes aged surprisingly well.</p>
   <noscript>Enable JavaScript to adjust the window and read individual cases.</noscript>
   <nav id="tabs" aria-label="Case groups"></nav>
@@ -120,7 +242,7 @@ footer{border-top:1px solid var(--line);padding:20px 0;margin-bottom:12px}
     <aside id="detail" aria-label="Selected case" tabindex="-1"></aside>
   </div>
   <section id="pilot">
-    <div class="eyebrow">02 &nbsp; / &nbsp; The episode sample</div>
+    <div class="eyebrow">The episode sample</div>
     <h2>What about the misses?</h2>
     <p>The gallery starts with interesting claims. This pilot starts with eight randomly selected episodes, one per show for each of two years. Every episode stays in the sample, even when it yields zero predictions.</p>
     <details><summary>View the eight episodes <small>Review pending</small></summary>
@@ -135,7 +257,7 @@ footer{border-top:1px solid var(--line);padding:20px 0;margin-bottom:12px}
     </details>
   </section>
 </main>
-<footer><span>Called It? &nbsp; / &nbsp; v0.1.0</span><span>Evidence snapshot · Dec 20, 2026</span></footer>
+<footer><span>Called It? &nbsp; / &nbsp; Research preview</span><span>Evidence snapshot · Dec 20, 2026</span></footer>
 <script>
 'use strict'
 // Dates are calendar dates. Comparing validated ISO strings avoids timezone drift.
@@ -177,7 +299,7 @@ function assess(row, years, asOf) {
     targetBeyond: Boolean(target && cutoff && target.from > cutoff)}
 }
 
-const data = {"asOf":"2026-12-20","collection":"Curated examples","review":"Source review only. No complete episode audits.","cases":[{"id":"fox","show":"The Simpsons","episode":"S10E05","name":"When You Dish Upon a Star","aired":"1998-11-08","kind":"Sight gag","title":"Disney owns the Fox film studio","outcome":"realized","event":"2019-03-20","target":null,"scene":"A studio sign places 20th Century Fox under Disney. The sign gives no deadline.","note":"Disney announced its agreement on December 14, 2017. The purchase closed on March 20, 2019. Ownership is the test, so the closing date counts. The deal included the film studio and excluded several other Fox businesses.","rule":"Disney must take ownership of the studio. An announced deal alone is insufficient.","sources":[{"label":"Apple TV · episode","url":"https://tv.apple.com/us/episode/when-you-dish-upon-a-star/umc.cmc.642x5ml6ownffeetc5c92o0bp?showId=umc.cmc.1kfo3z1jtaj8ff6wsh9cvxbwu"},{"label":"CBS · sign","url":"https://www.cbsnews.com/pittsburgh/news/the-simpsons-predicted-disney-would-buy-fox/"},{"label":"Disney · agreement","url":"https://investors.thewaltdisneycompany.com/news/news-details/2017/The-Walt-Disney-Company-To-Acquire-Twenty-First-Century-Fox-Inc--After-Spinoff-Of-Certain-Businesses-For-52-4-Billion-In-Stock-12-14-2017/default.aspx"},{"label":"SEC · closing","url":"https://www.sec.gov/Archives/edgar/data/1744489/000174448921000220/dis-20211002.htm"}],"short":"Disney buys the Fox studio"},{"id":"kitty","show":"South Park","episode":"S10E08","name":"Make Love, Not Warcraft","aired":"2006-10-04","kind":"Fictional title","title":"Hello Kitty Island Adventure becomes a real game","outcome":"realized","event":"2023-07-28","target":null,"scene":"When the boys start talking about World of Warcraft, Butters names the game he plays instead.","note":"Apple Arcade released a game with the exact title. An earlier April Fools announcement falls short. The developer denies an affiliation with South Park. A name match alone tells us little about inspiration.","rule":"A playable game must be publicly released under that exact title.","sources":[{"label":"South Park · episode","url":"https://southpark.cc.com/episodes/hk2x6r/south-park-make-love-not-warcraft-season-10-ep-8"},{"label":"Daily Dot · dialogue","url":"https://dailydot.com/hello-kitty-island-adventure-south-park-real-game"},{"label":"Apple · release","url":"https://www.apple.com/newsroom/2023/07/join-hello-kitty-and-friends-on-a-charming-island-adventure-on-apple-arcade/"},{"label":"VICE · interview","url":"https://www.vice.com/en/article/logan-beru-director-of-marketing-dishes-on-hello-kitty-island-adventure-and-how-it-became-a-cozy-game-icon-interview/"}],"short":"Hello Kitty Island Adventure"},{"id":"nobel","show":"The Simpsons","episode":"S22E01","name":"Elementary School Musical","aired":"2010-09-26","kind":"Prize pool","title":"Milhouse picks Bengt Holmström","outcome":"realized","event":"2016-10-10","target":{"from":"2010-10-11","to":"2010-10-11","label":"2010 award cycle","basis":"Inferred from the episode’s betting pool"},"scene":"Milhouse’s pick for the economics prize appears on a betting sheet as the children wait for the awards.","note":"Diamond, Mortensen and Pissarides won in 2010. Holmström shared the prize with Oliver Hart in 2016. The name is a match. Interpreting the bet as a pick for the upcoming awards gives it a separate timing miss.","rule":"Holmström must win or share the economics prize. Grade the 2010 pool separately from an eventual win.","sources":[{"label":"Rotten Tomatoes · date","url":"https://www.rottentomatoes.com/tv/the_simpsons/s22/e01"},{"label":"Boston Globe · scene","url":"https://www.bostonglobe.com/metro/2016/10/11/simpsons-character-milhouse-predicted-mit-professor-bengt-holmstrom-would-win-nobel/DO33f8GZTIqArzyKgBprCJ/story.html"},{"label":"Academy · 2010","url":"https://www.nobelprize.org/uploads/2018/06/press-12.pdf#page=1"},{"label":"Academy · 2016","url":"https://www.nobelprize.org/uploads/2018/06/press-37.pdf#page=1"}],"short":"Holmström wins the prize"},{"id":"football","show":"The Simpsons","episode":"S03E14","name":"Lisa the Greek","aired":"1992-01-23","kind":"Game pick","title":"Washington wins Super Bowl XXVI","outcome":"realized","event":"1992-01-26","target":{"from":"1992-01-26","to":"1992-01-26","label":"Super Bowl XXVI","basis":"The game identifies the date"},"scene":"Lisa ties the outcome of the Washington versus Buffalo game to her feelings about her dad.","note":"Three days after the original broadcast, Washington defeated Buffalo 37 to 24. This case concerns only that game. The teams were known, so a right pick here has a different baseline from a distant acquisition.","rule":"Washington must beat Buffalo in Super Bowl XXVI. A different season cannot substitute.","sources":[{"label":"TIME · scene and date","url":"https://time.com/5510210/simpsons-super-bowl-predictions/"},{"label":"Wikisimpsons · episode","url":"https://simpsonswiki.com/wiki/Lisa_the_Greek"},{"label":"NFL · result","url":"https://www.nfl.com/photos/best-of-the-super-bowl-09000d5d8184d0f0"}],"short":"Super Bowl XXVI"},{"id":"lso","show":"The Simpsons","episode":"S07E24","name":"Homerpalooza","aired":"1996-05-19","kind":"Show-inspired event","title":"Cypress Hill performs with the London Symphony Orchestra","outcome":"realized","event":"2024-07-10","target":null,"scene":"Cypress Hill and the London Symphony Orchestra wind up on the same bill.","note":"The two acts played together at London’s Royal Albert Hall. The episode helped inspire the concert. It belongs in an archive of things that happened, with a clear flag for influence.","rule":"The named group and orchestra must perform together at a real concert.","sources":[{"label":"Rotten Tomatoes · date","url":"https://www.rottentomatoes.com/tv/the_simpsons/s07/e24"},{"label":"ABC · inspiration","url":"https://www.abc.net.au/news/2024-07-11/cypress-hill-london-symphony-orchestra-concert-the-simpsons/104086744"},{"label":"Royal Albert Hall · concert","url":"https://catalogue.royalalberthall.com/Record.aspx?id=Work13246&src=CalmView.Works"},{"label":"Cypress Hill · recap","url":"https://cypresshill.com/2024/07/11/a-simpsons-joke-comes-true-for-cypress-hill/"}],"short":"Cypress Hill with the LSO"},{"id":"oil","show":"Futurama","episode":"S03E13","name":"Bendin’ in the Wind","aired":"2001-04-22","kind":"Dated dialogue","title":"Petroleum reserves run dry in 2038","outcome":"open","event":null,"target":{"from":"2038-01-01","to":"2038-12-31","label":"During 2038","basis":"Year stated in dialogue"},"scene":"While Fry tries to start an old van, the dialogue dates the exhaustion of petroleum reserves to 2038.","note":"A Reddit timeline says 2028. Two transcripts agree on 2038. Keep the forecast open even though its 20-year comparison window closed in 2021. Direct footage and a timestamp are still needed.","rule":"Use global proved crude oil reserves as a proxy. Require positive reserves at the start of 2038 and documented exhaustion that year. Continued production from reserves after 2038 weighs against a literal reading. Missing data stays unresolved.","sources":[{"label":"Reddit · lead","url":"https://www.reddit.com/r/cartoons/comments/1qba1lc/in_cartoons_what_are_examples_of_upcoming_dates/"},{"label":"Rotten Tomatoes · date","url":"https://www.rottentomatoes.com/tv/futurama/s03/e13"},{"label":"IMSDb · transcript","url":"https://imsdb.com/transcripts/Futurama-Bendin%27-In-The-Wind.html"},{"label":"Forever Dreaming · transcript","url":"https://transcripts.foreverdreaming.org/viewtopic.php?t=62358"}]},{"id":"mars","show":"The Simpsons","episode":"S27E16","name":"The Marge-ian Chronicles","aired":"2016-03-13","kind":"Flash-forward","title":"People live on Mars in 2051","outcome":"open","event":null,"target":{"from":"2051-01-01","to":"2051-12-31","label":"During 2051","basis":"Story year inferred from the flash-forward"},"scene":"An earlier Mars launch falls through. A flash-forward later shows people living on Mars.","note":"The fictional mission plan and the later scene are different claims. The displayed target here is the year of habitation. An earlier landing alone would leave that question open.","rule":"Require independent confirmation that people reside in a surface habitat on Mars during 2051. A flyby, a plan or a robotic mission does not qualify.","sources":[{"label":"Rotten Tomatoes · date","url":"https://www.rottentomatoes.com/tv/the_simpsons/s27/e16"},{"label":"Wikisimpsons · plot","url":"https://simpsonswiki.com/wiki/The_Marge-ian_Chronicles"},{"label":"WatchMojo · flash-forward","url":"https://www.watchmojo.com/articles/top-10-simpsons-predictions-that-havent-come-true-yet"},{"label":"NASA · Mars","url":"https://science.nasa.gov/mars/"}]},{"id":"dart","show":"Futurama","episode":"S01E08","name":"A Big Piece of Garbage","aired":"1999-05-11","kind":"Loose analogy","title":"A collision deflects a threat in space","outcome":"partial","event":"2022-09-26","target":null,"scene":"A second ball of garbage is fired at an incoming mass of waste to divert it from Earth.","note":"NASA’s DART spacecraft altered the orbit of Dimorphos. It was a controlled test on a harmless asteroid moonlet. The shared mechanism makes a good analogy, but the target, threat and projectile differ.","rule":"For the literal gag, require an incoming mass of waste to be diverted with another mass of waste. DART serves only as a comparison.","sources":[{"label":"Rotten Tomatoes · date","url":"https://www.rottentomatoes.com/tv/futurama/s01/e08"},{"label":"Episode synopsis","url":"https://en.wikipedia.org/wiki/A_Big_Piece_of_Garbage"},{"label":"NASA · impact","url":"https://science.nasa.gov/mission/Dart/"},{"label":"NASA · result","url":"https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/"},{"label":"NASA · threat status","url":"https://science.nasa.gov/planetary-defense-dart/"}]},{"id":"marathon","show":"Family Guy","episode":"S11E16","name":"Turban Cowboy","aired":"2013-03-17","kind":"Altered clip","title":"A supposed Boston Marathon prediction","outcome":"excluded","event":null,"target":null,"scene":"A circulating edit joins a marathon scene to a separate explosion scene.","note":"Reporting on the original episode confirms the scenes were unrelated. Combining them created the alleged prediction. The case remains visible for fact-checking and never earns credit.","rule":"The original broadcast would need to depict a bombing at that race in a single connected sequence.","sources":[{"label":"Apple TV · episode","url":"https://tv.apple.com/us/episode/turban-cowboy/umc.cmc.4959ysegloxb0xph1myn3nd00?showId=umc.cmc.19tw0rz87wtuskutsuzcqo8z9"},{"label":"AP via CBS · edit","url":"https://www.cbsnews.com/news/fox-pulls-family-guy-episode-that-depicts-deaths-at-boston-marathon/"}]}],"queue":[{"show":"The Simpsons","episode":"S11E21","aired":"2000-05-14","name":"It's a Mad, Mad, Mad, Mad Marge","url":"https://www.tvmaze.com/seasons/322/the-simpsons-season-11/episodes","poolSize":21},{"show":"The Simpsons","episode":"S12E18","aired":"2001-04-29","name":"Trilogy of Error","url":"https://www.tvmaze.com/seasons/323/the-simpsons-season-12/episodes","poolSize":19},{"show":"South Park","episode":"S04E08","aired":"2000-07-12","name":"Something You Can Do with Your Finger (a.k.a. Fingerbang)","url":"https://www.tvmaze.com/shows/112/south-park/episodes","poolSize":18},{"show":"South Park","episode":"S05E04","aired":"2001-07-11","name":"Scott Tenorman Must Die","url":"https://www.tvmaze.com/shows/112/south-park/episodes","poolSize":14},{"show":"Family Guy","episode":"S02E15","aired":"2000-06-13","name":"Dammit Janet","url":"https://www.tvmaze.com/seasons/339/family-guy-season-2/episodes","poolSize":18},{"show":"Family Guy","episode":"S03E09","aired":"2001-09-05","name":"Mr. Saturday Knight","url":"https://www.tvmaze.com/seasons/340/family-guy-season-3/episodes","poolSize":16},{"show":"Futurama","episode":"S02E09","aired":"2000-02-06","name":"Why Must I Be a Crustacean in Love","url":"https://www.tvmaze.com/shows/538/futurama/episodes","poolSize":15},{"show":"Futurama","episode":"S03E07","aired":"2001-02-18","name":"The Day the Earth Stood Stupid","url":"https://www.tvmaze.com/shows/538/futurama/episodes","poolSize":14}]}
+const data = {"asOf":"2026-12-20","collection":"Curated examples","review":"Source review only. No complete episode audits.","cases":[{"id":"fox","show":"The Simpsons","episode":"S10E05","name":"When You Dish Upon a Star","aired":"1998-11-08","kind":"Sight gag","title":"Disney owns the Fox film studio","outcome":"realized","event":"2019-03-20","target":null,"scene":"A studio sign places 20th Century Fox under Disney. The sign gives no deadline.","note":"Disney announced its agreement on December 14, 2017. The purchase closed on March 20, 2019. Ownership is the test, so the closing date counts. The deal included the film studio and excluded several other Fox businesses.","rule":"Disney must take ownership of the studio. An announced deal alone is insufficient.","sources":[{"label":"Apple TV · episode","url":"https://tv.apple.com/us/episode/when-you-dish-upon-a-star/umc.cmc.642x5ml6ownffeetc5c92o0bp?showId=umc.cmc.1kfo3z1jtaj8ff6wsh9cvxbwu"},{"label":"CBS · sign","url":"https://www.cbsnews.com/pittsburgh/news/the-simpsons-predicted-disney-would-buy-fox/"},{"label":"Disney · agreement","url":"https://investors.thewaltdisneycompany.com/news/news-details/2017/The-Walt-Disney-Company-To-Acquire-Twenty-First-Century-Fox-Inc--After-Spinoff-Of-Certain-Businesses-For-52-4-Billion-In-Stock-12-14-2017/default.aspx"},{"label":"SEC · closing","url":"https://www.sec.gov/Archives/edgar/data/1744489/000174448921000220/dis-20211002.htm"}],"short":"Disney buys the Fox studio"},{"id":"kitty","show":"South Park","episode":"S10E08","name":"Make Love, Not Warcraft","aired":"2006-10-04","kind":"Fictional title","title":"Hello Kitty Island Adventure becomes a real game","outcome":"realized","event":"2023-07-28","target":null,"scene":"When the boys start talking about World of Warcraft, Butters names the game he plays instead.","note":"Apple Arcade released a game with the exact title. An earlier April Fools announcement falls short. The developer denies an affiliation with South Park. A name match alone tells us little about inspiration.","rule":"A playable game must be publicly released under that exact title.","sources":[{"label":"South Park · episode","url":"https://southpark.cc.com/episodes/hk2x6r/south-park-make-love-not-warcraft-season-10-ep-8"},{"label":"Daily Dot · dialogue","url":"https://dailydot.com/hello-kitty-island-adventure-south-park-real-game"},{"label":"Apple · release","url":"https://www.apple.com/newsroom/2023/07/join-hello-kitty-and-friends-on-a-charming-island-adventure-on-apple-arcade/"},{"label":"VICE · interview","url":"https://www.vice.com/en/article/logan-beru-director-of-marketing-dishes-on-hello-kitty-island-adventure-and-how-it-became-a-cozy-game-icon-interview/"}],"short":"Hello Kitty Island Adventure"},{"id":"nobel","show":"The Simpsons","episode":"S22E01","name":"Elementary School Musical","aired":"2010-09-26","kind":"Prize pool","title":"Milhouse picks Bengt Holmström","outcome":"realized","event":"2016-10-10","target":{"from":"2010-10-11","to":"2010-10-11","label":"2010 award cycle","basis":"Inferred from the episode’s betting pool"},"scene":"Milhouse’s pick for the economics prize appears on a betting sheet as the children wait for the awards.","note":"Diamond, Mortensen and Pissarides won in 2010. Holmström shared the prize with Oliver Hart in 2016. The name is a match. Interpreting the bet as a pick for the upcoming awards gives it a separate timing miss.","rule":"Holmström must win or share the economics prize. Grade the 2010 pool separately from an eventual win.","sources":[{"label":"Rotten Tomatoes · date","url":"https://www.rottentomatoes.com/tv/the_simpsons/s22/e01"},{"label":"Boston Globe · scene","url":"https://www.bostonglobe.com/metro/2016/10/11/simpsons-character-milhouse-predicted-mit-professor-bengt-holmstrom-would-win-nobel/DO33f8GZTIqArzyKgBprCJ/story.html"},{"label":"Academy · 2010","url":"https://www.nobelprize.org/uploads/2018/06/press-12.pdf#page=1"},{"label":"Academy · 2016","url":"https://www.nobelprize.org/uploads/2018/06/press-37.pdf#page=1"}],"short":"Holmström wins the prize"},{"id":"football","show":"The Simpsons","episode":"S03E14","name":"Lisa the Greek","aired":"1992-01-23","kind":"Game pick","title":"Washington wins Super Bowl XXVI","outcome":"realized","event":"1992-01-26","target":{"from":"1992-01-26","to":"1992-01-26","label":"Super Bowl XXVI","basis":"The game identifies the date"},"scene":"Lisa ties the outcome of the Washington versus Buffalo game to her feelings about her dad.","note":"Three days after the original broadcast, Washington defeated Buffalo 37 to 24. This case concerns only that game. The teams were known, so a right pick here has a different baseline from a distant acquisition.","rule":"Washington must beat Buffalo in Super Bowl XXVI. A different season cannot substitute.","sources":[{"label":"TIME · scene and date","url":"https://time.com/5510210/simpsons-super-bowl-predictions/"},{"label":"Wikisimpsons · episode","url":"https://simpsonswiki.com/wiki/Lisa_the_Greek"},{"label":"NFL · result","url":"https://www.nfl.com/photos/best-of-the-super-bowl-09000d5d8184d0f0"}],"short":"Super Bowl XXVI"},{"id":"lso","show":"The Simpsons","episode":"S07E24","name":"Homerpalooza","aired":"1996-05-19","kind":"Show-inspired event","title":"Cypress Hill performs with the London Symphony Orchestra","outcome":"realized","event":"2024-07-10","target":null,"scene":"Cypress Hill and the London Symphony Orchestra wind up on the same bill.","note":"The two acts played together at London’s Royal Albert Hall. The episode helped inspire the concert. It belongs in an archive of things that happened, with a clear flag for influence.","rule":"The named group and orchestra must perform together at a real concert.","sources":[{"label":"Rotten Tomatoes · date","url":"https://www.rottentomatoes.com/tv/the_simpsons/s07/e24"},{"label":"ABC · inspiration","url":"https://www.abc.net.au/news/2024-07-11/cypress-hill-london-symphony-orchestra-concert-the-simpsons/104086744"},{"label":"Royal Albert Hall · concert","url":"https://catalogue.royalalberthall.com/Record.aspx?id=Work13246&src=CalmView.Works"},{"label":"Cypress Hill · recap","url":"https://cypresshill.com/2024/07/11/a-simpsons-joke-comes-true-for-cypress-hill/"}],"short":"Cypress Hill with the LSO"},{"id":"oil","show":"Futurama","episode":"S03E13","name":"Bendin’ in the Wind","aired":"2001-04-22","kind":"Dated dialogue","title":"Petroleum reserves run dry in 2038","outcome":"open","event":null,"target":{"from":"2038-01-01","to":"2038-12-31","label":"During 2038","basis":"Year stated in dialogue"},"scene":"While Fry tries to start an old van, the dialogue dates the exhaustion of petroleum reserves to 2038.","note":"A Reddit timeline says 2028. Two transcripts agree on 2038. Keep the forecast open even though its 20-year comparison window closed in 2021. Direct footage and a timestamp are still needed.","rule":"Use global proved crude oil reserves as a proxy. Require positive reserves at the start of 2038 and documented exhaustion that year. Continued production from reserves after 2038 weighs against a literal reading. Missing data stays unresolved.","sources":[{"label":"Reddit · lead","url":"https://www.reddit.com/r/cartoons/comments/1qba1lc/in_cartoons_what_are_examples_of_upcoming_dates/"},{"label":"Rotten Tomatoes · date","url":"https://www.rottentomatoes.com/tv/futurama/s03/e13"},{"label":"IMSDb · transcript","url":"https://imsdb.com/transcripts/Futurama-Bendin%27-In-The-Wind.html"},{"label":"Forever Dreaming · transcript","url":"https://transcripts.foreverdreaming.org/viewtopic.php?t=62358"}]},{"id":"mars","show":"The Simpsons","episode":"S27E16","name":"The Marge-ian Chronicles","aired":"2016-03-13","kind":"Flash-forward","title":"People live on Mars in 2051","outcome":"open","event":null,"target":{"from":"2051-01-01","to":"2051-12-31","label":"During 2051","basis":"Story year inferred from the flash-forward"},"scene":"An earlier Mars launch falls through. A flash-forward later shows people living on Mars.","note":"The fictional mission plan and the later scene are different claims. The displayed target here is the year of habitation. An earlier landing alone would leave that question open.","rule":"Require independent confirmation that people reside in a surface habitat on Mars during 2051. A flyby, a plan or a robotic mission does not qualify.","sources":[{"label":"Rotten Tomatoes · date","url":"https://www.rottentomatoes.com/tv/the_simpsons/s27/e16"},{"label":"Wikisimpsons · plot","url":"https://simpsonswiki.com/wiki/The_Marge-ian_Chronicles"},{"label":"WatchMojo · flash-forward","url":"https://www.watchmojo.com/articles/top-10-simpsons-predictions-that-havent-come-true-yet"},{"label":"NASA · Mars","url":"https://science.nasa.gov/mars/"}]},{"id":"dart","show":"Futurama","episode":"S01E08","name":"A Big Piece of Garbage","aired":"1999-05-11","kind":"Loose analogy","title":"A collision deflects a threat in space","outcome":"partial","event":"2022-09-26","target":null,"scene":"A second ball of garbage is fired at an incoming mass of waste to divert it from Earth.","note":"NASA’s DART spacecraft altered the orbit of Dimorphos. It was a controlled test on a harmless asteroid moonlet. The shared mechanism makes a good analogy, but the target, threat and projectile differ.","rule":"For the literal gag, require an incoming mass of waste to be diverted with another mass of waste. DART serves only as a comparison.","sources":[{"label":"Rotten Tomatoes · date","url":"https://www.rottentomatoes.com/tv/futurama/s01/e08"},{"label":"Episode synopsis","url":"https://en.wikipedia.org/wiki/A_Big_Piece_of_Garbage"},{"label":"NASA · impact","url":"https://science.nasa.gov/mission/Dart/"},{"label":"NASA · result","url":"https://www.nasa.gov/news-release/nasa-confirms-dart-mission-impact-changed-asteroids-motion-in-space/"},{"label":"NASA · threat status","url":"https://science.nasa.gov/planetary-defense-dart/"}]},{"id":"marathon","show":"Family Guy","episode":"S11E16","name":"Turban Cowboy","aired":"2013-03-17","kind":"Altered clip","title":"A supposed Boston Marathon prediction","outcome":"excluded","event":null,"target":null,"scene":"A circulating edit joins a marathon scene to a separate explosion scene.","note":"Reporting on the original episode confirms the scenes were unrelated. Combining them created the alleged prediction. The case remains visible for fact-checking and never earns credit.","rule":"The original broadcast would need to depict a bombing at that race in a single connected sequence.","sources":[{"label":"Apple TV · episode","url":"https://tv.apple.com/us/episode/turban-cowboy/umc.cmc.4959ysegloxb0xph1myn3nd00?showId=umc.cmc.19tw0rz87wtuskutsuzcqo8z9"},{"label":"AP via CBS · edit","url":"https://www.cbsnews.com/news/fox-pulls-family-guy-episode-that-depicts-deaths-at-boston-marathon/"}]}],"queue":[{"show":"The Simpsons","episode":"S11E21","aired":"2000-05-14","name":"It's a Mad, Mad, Mad, Mad Marge","url":"https://www.tvmaze.com/seasons/322/the-simpsons-season-11/episodes","poolSize":21},{"show":"The Simpsons","episode":"S12E18","aired":"2001-04-29","name":"Trilogy of Error","url":"https://www.tvmaze.com/seasons/323/the-simpsons-season-12/episodes","poolSize":19},{"show":"South Park","episode":"S04E08","aired":"2000-07-12","name":"Something You Can Do with Your Finger (a.k.a. Fingerbang)","url":"https://www.tvmaze.com/shows/112/south-park/episodes","poolSize":18},{"show":"South Park","episode":"S05E04","aired":"2001-07-11","name":"Scott Tenorman Must Die","url":"https://www.tvmaze.com/shows/112/south-park/episodes","poolSize":14},{"show":"Family Guy","episode":"S02E15","aired":"2000-06-13","name":"Dammit Janet","url":"https://www.tvmaze.com/seasons/339/family-guy-season-2/episodes","poolSize":18},{"show":"Family Guy","episode":"S03E09","aired":"2001-09-05","name":"Mr. Saturday Knight","url":"https://www.tvmaze.com/seasons/340/family-guy-season-3/episodes","poolSize":16},{"show":"Futurama","episode":"S02E09","aired":"2000-02-06","name":"Why Must I Be a Crustacean in Love","url":"https://www.tvmaze.com/shows/538/futurama/episodes","poolSize":15},{"show":"Futurama","episode":"S03E07","aired":"2001-02-18","name":"The Day the Earth Stood Stupid","url":"https://www.tvmaze.com/shows/538/futurama/episodes","poolSize":14}],"nobel":{"category":"Economic Sciences","firstAward":2010,"lastAward":2026,"sources":[{"label":"The sheet · MIT News","url":"https://news.mit.edu/2016/top-tweets-2016"},{"label":"Four picks · September 2010","url":"https://organizationsandmarkets.com/2010/09/30/oliver-williamson-to-win-physics-nobel/"},{"label":"Thomson · 2002 to 2010","url":"https://www.timeshighereducation.com/news/nobel-prize-predictions-2002-10/413621.article"},{"label":"Thomson · 2006 release","url":"https://thomsonreuters.gcs-web.com/news-releases/news-release-details/thomson-scientific-predicts-nobel-laureates"},{"label":"Ladbrokes · October 2009","url":"https://gregmankiw.blogspot.com/2009/10/nobel-odds.html"},{"label":"Laureates · American Economic Association","url":"https://www.aeaweb.org/about-aea/honors-awards/nobel-laureates"}],"sheet":[{"picker":"Martin","name":"Jagdish Bhagwati"},{"picker":"Milhouse","name":"Bengt Holmström"},{"picker":"Database","name":"Avinash Dixit"},{"picker":"Lisa","name":"Elhanan Helpman"}],"people":[{"name":"Alberto Alesina","thomson":"2010"},{"name":"Armen Alchian","thomson":"2008"},{"name":"Robert Barro","thomson":"2002-05","ladbrokes":true},{"name":"William Baumol","ladbrokes":true},{"name":"Jagdish Bhagwati","thomson":"2006","ladbrokes":true},{"name":"Harold Demsetz","thomson":"2008"},{"name":"Peter Diamond","ladbrokes":true,"prize":2010},{"name":"Avinash Dixit","thomson":"2006","ladbrokes":true},{"name":"Robert Engle","thomson":"2002-05","prize":2003},{"name":"Eugene Fama","thomson":"2002-05","ladbrokes":true,"prize":2013},{"name":"Ernst Fehr","thomson":"2009","ladbrokes":true},{"name":"Martin Feldstein","thomson":"2008","ladbrokes":true},{"name":"Kenneth French","thomson":"2002-05","ladbrokes":true},{"name":"Jordi Galí","thomson":"2009"},{"name":"Mark Gertler","thomson":"2009"},{"name":"Clive Granger","thomson":"2002-05","prize":2003},{"name":"Gene Grossman","thomson":"2007","ladbrokes":true},{"name":"Lars Peter Hansen","thomson":"2008","ladbrokes":true,"prize":2013},{"name":"Oliver Hart","thomson":"2006","ladbrokes":true,"prize":2016},{"name":"Elhanan Helpman","thomson":"2007","ladbrokes":true},{"name":"Bengt Holmström","thomson":"2006","ladbrokes":true,"prize":2016},{"name":"Dale Jorgenson","thomson":"2006","ladbrokes":true},{"name":"Daniel Kahneman","thomson":"2002-05","prize":2002},{"name":"Nobuhiro Kiyotaki","thomson":"2010"},{"name":"Paul Krugman","thomson":"2006","prize":2008},{"name":"Karl-Göran Mäler","ladbrokes":true},{"name":"Paul Milgrom","thomson":"2007","ladbrokes":true,"prize":2020},{"name":"John H. Moore","thomson":"2010"},{"name":"Dale Mortensen","ladbrokes":true,"prize":2010},{"name":"Kevin M. Murphy","thomson":"2010"},{"name":"William Nordhaus","thomson":"2009","ladbrokes":true,"prize":2018},{"name":"Elinor Ostrom","ladbrokes":true,"prize":2009},{"name":"Christopher Pissarides","ladbrokes":true,"prize":2010},{"name":"Matthew Rabin","thomson":"2009","ladbrokes":true},{"name":"Paul Romer","thomson":"2002-05","ladbrokes":true,"prize":2018},{"name":"Xavier Sala-i-Martin","ladbrokes":true},{"name":"Thomas Sargent","thomson":"2008","ladbrokes":true,"prize":2011},{"name":"Robert Shiller","ladbrokes":true,"prize":2013},{"name":"Christopher Sims","thomson":"2008","ladbrokes":true,"prize":2011},{"name":"Nancy Stokey","ladbrokes":true},{"name":"John Taylor","thomson":"2009"},{"name":"Richard Thaler","thomson":"2002-05","prize":2017},{"name":"Jean Tirole","thomson":"2007","ladbrokes":true,"prize":2014},{"name":"Martin Weitzman","thomson":"2009","ladbrokes":true},{"name":"Oliver Williamson","thomson":"2006","ladbrokes":true,"prize":2009},{"name":"Robert Wilson","thomson":"2007","ladbrokes":true,"prize":2020}]}}
 // The builder provides "data" and the shared date functions above this script.
 const byId = id => document.getElementById(id)
 const esc = value => String(value).replaceAll('&','&amp;').replaceAll('<','&lt;')
@@ -313,6 +435,142 @@ byId('queue').innerHTML = data.queue.map(row => '<div class="qrow"><b>' +
   '<span>' + date(row.aired) + '</span></div>').join('')
 document.querySelector('a[href="#rules"]').addEventListener('click', () => {byId('rules').open = true})
 render()
+
+// Count equally weighted subsets of people, conditional on the observed awards.
+// Shared prizes stay together in the history. No independence assumption is needed.
+function choose(n,k) {
+  if (k < 0 || k > n) return 0
+  let count = 1
+  for (let i=1; i<=k; i++) count = count*(n-i+1)/i
+  return count
+}
+
+function shortlist(study, list) {
+  if (!['thomson','ladbrokes'].includes(list)) throw Error('Unknown comparison list')
+  const rows = study.people.filter(r => r[list] && (!r.prize || r.prize >= study.firstAward))
+  const names = new Set(rows.map(r=>r.name))
+  if (names.size !== rows.length || !study.sheet.every(r=>names.has(r.name))) {
+    throw Error('Check unique names and all four picks')
+  }
+  return rows
+}
+
+function comparePicks(study, list, year) {
+  if (!Number.isInteger(year) || year < study.firstAward || year > study.lastAward) {
+    throw Error('Outside the observed award years')
+  }
+  const rows = shortlist(study,list)
+  const n = rows.length
+  const k = rows.filter(r=>r.prize <= year).length
+  const size = study.sheet.length
+  const total = choose(n,size)
+  const hits = total - choose(n-k,size)
+  return {year, n, k, total, hits, one:k/n, four:hits/total}
+}
+
+function drawNames(people, size, random = Math.random) {
+  const pool = [...people]
+  // Partial Fisher-Yates shuffle for the illustrative draw only.
+  for (let i=0; i<size; i++) {
+    const j = i + Math.floor(random()*(pool.length-i))
+    const tmp = pool[i]
+    pool[i] = pool[j]
+    pool[j] = tmp
+  }
+  return pool.slice(0,size)
+}
+
+const percent = x => (100*x).toFixed(1)+'%'
+
+// Also used in the README figure. Plot each award cycle as a discrete step.
+function historyPlot(study,list,through) {
+  const years = Array.from({length:study.lastAward-study.firstAward+1},
+    (_,i)=>comparePicks(study,list,study.firstAward+i))
+  const x = year => 44 + 484*(year-study.firstAward)/(study.lastAward-study.firstAward)
+  const y = value => 153 - value*138
+  const tick = x(through)
+  const current = years[through-study.firstAward]
+  const series = (key,color) => {
+    const point = y(current[key])
+    const path = years.map((r,i) => (i?'H':'M')+x(r.year)+(i?' V':' ')+y(r[key])).join(' ')
+    return `<path d="${path}" fill="none" stroke="${color}" stroke-width="3.5" stroke-linejoin="round" ${key==='one'?'stroke-dasharray="6 4"':''}/>
+      <circle cx="${tick}" cy="${point}" r="${key==='one'?4:6}" fill="${color}" stroke="white" stroke-width="2"/>`
+  }
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 168" aria-hidden="true">
+    <g font-family="Arial,sans-serif" font-size="13" fill="#526573" text-anchor="end">
+    ${[1,.75,.5,.25,0].map(p=>`<text x="36" y="${y(p)+4}">${100*p}%</text>
+      <path d="M44 ${y(p)} H528" stroke="#d9e2e3" stroke-width="1"/>`).join('')}
+    </g>
+    <path d="M${tick} 5 V159" stroke="#152834" stroke-width="1.5"/>
+    ${series('four','#00675e')}${series('one','#ad4229')}
+    <rect x="${tick+2}" width="${530-tick}" y="0" height="163" fill="white" opacity=".72"/>
+  </svg>`
+}
+
+// The report builder supplies study data, DOM helpers and the shared counting functions.
+function mountNobel(study) {
+  const source = byId('pool-source')
+  const slider = byId('award-year')
+  const fmt = n => n.toLocaleString('en-US')
+  const famous = study.people.find(p=>p.name === study.sheet.find(s=>s.picker==='Milhouse').name)
+  const sheet = study.sheet.map(p=>({...p,...study.people.find(r=>r.name===p.name)}))
+  let draw = []
+  slider.min = study.firstAward
+  slider.max = study.lastAward
+  slider.value = famous.prize
+  byId('evidence-links').innerHTML = study.sources.map(s=>link(s.url,s.label)).join('')
+
+  function updateDraw() {
+    byId('draw-label').textContent = draw.length ? 'Draw again' : 'Draw four names'
+    const year = +slider.value
+    const winners = draw.filter(r=>r.prize<=year).length
+    byId('draw-result').innerHTML = !draw.length ? 'Try a random group from the same list.' :
+      `<strong>${winners} of 4 won by ${year}</strong> ` +
+      draw.map(r=>esc(r.name)+(r.prize<=year?' ✓':'')).join(' · ')
+  }
+
+  function update() {
+    const year = +slider.value
+    const list = source.value
+    const rows = shortlist(study,list)
+    const {n,k,hits,total,one,four} = comparePicks(study,list,year)
+    byId('through').textContent = year
+    byId('one-rate').textContent = percent(one)
+    byId('four-rate').textContent = percent(four)
+    byId('history').innerHTML = historyPlot(study,list,year)
+    byId('pool-counts').innerHTML = `<b>${k} of ${n}</b> contenders won by ${year}. <b>${fmt(hits)} of ${fmt(total)}</b> possible groups of four included a winner.`
+    byId('pick-list').innerHTML = sheet.map(r => {
+      const won = r.prize<=year
+      return `<div class="pick${won?' won':''}"><small>${esc(r.picker)}</small><b>${esc(r.name)}</b><span>${won?'✓ '+r.prize:'No win'}</span></div>`
+    }).join('')
+    byId('pool-score').textContent = year === study.firstAward
+      ? '0 of 4. Diamond, Mortensen and Pissarides won the 2010 prize.'
+      : year < famous.prize ? `0 of 4. No one on the sheet had won by ${year}.`
+      : '1 of 4. Holmström shared the 2016 prize with Oliver Hart, six years after the bet.'
+    const excluded = study.people.filter(p=>p[list] && p.prize < study.firstAward)
+    byId('equation').textContent = `${fmt(total)} groups minus ${fmt(total-hits)} with no winner leaves ${fmt(hits)} with at least one. That’s ${percent(four)}.`
+    byId('names-heading').textContent = (list==='thomson'?'Thomson':'Ladbrokes')+' · '+n+' contenders'
+    byId('pool-exclusions').textContent = 'Previous winners excluded from the draw include ' +
+      excluded.map(r=>r.name+' ('+r.prize+')').join(', ')+'.'
+    byId('table-year').textContent = year
+    byId('pool-names').innerHTML = rows.map(r=>`<tr><td>${esc(r.name)}</td><td>${list==='thomson'?esc(r.thomson):'2009'}</td><td>${r.prize<=year?r.prize:'·'}</td></tr>`).join('')
+    updateDraw()
+  }
+  for (const [id,year] of [['original',study.firstAward],['famous',famous.prize],['latest',study.lastAward]]) {
+    const button = byId(id)
+    button.textContent = year
+    button.addEventListener('click',()=>{ slider.value = year; update() })
+  }
+  byId('redraw').addEventListener('click',()=>{
+    draw = drawNames(shortlist(study,source.value),sheet.length)
+    updateDraw()
+  })
+  source.value = 'thomson'
+  source.addEventListener('change',()=>{ draw=[]; update() })
+  slider.addEventListener('input', update)
+  update()
+}
+mountNobel(data.nobel)
 
 </script>
 </body></html>

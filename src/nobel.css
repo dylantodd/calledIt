@@ -1,0 +1,68 @@
+#pool{border-bottom:1px solid var(--line);padding-bottom:28px}
+#pool .lede{max-width:825px}
+.experiment{display:grid;grid-template-columns:.91fr 1.25fr;gap:clamp(20px,3.2vw,43px);margin:28px 0}
+.experiment>section{min-width:0;border-radius:14px;padding:clamp(18px,2.3vw,30px)}
+.slip{background:var(--ink);color:white;display:flex;flex-direction:column}
+.slip-head,.list-control,.rates{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.slip .label,.ticket-id{color:#9cdccf;font:600 12px var(--mono)}
+.ticket-id{letter-spacing:.1em;white-space:nowrap}
+.slip-head{padding-bottom:20px;border-bottom:1px dashed #73919c}
+.pick{display:grid;grid-template-columns:21fr 55fr 21fr;align-items:center;gap:5px;padding:15px 0;border-bottom:1px solid #334955}
+.pick small,.pick span{font-size:13px;color:#c3d2d9}
+.pick span{font:12px var(--mono);text-align:right;white-space:nowrap}
+.pick b{font-size:clamp(14px,1.45vw,18px);font-weight:500;letter-spacing:-.02em}
+.won b,.won span{color:#80ebce;font-weight:700}
+.score-note{font-size:15px;margin:18px 0;color:#e4edf0}
+.draw-box{margin-top:auto;border-top:1px dashed #73919c;padding-top:18px}
+#redraw{background:#a0e5d9;color:#102a34;font-weight:700;border-radius:7px;padding:11px 16px;display:flex;align-items:center;gap:10px}
+#redraw:hover{background:#c1f9ee}
+#draw-result{font-size:13px;color:#c3d2d9;line-height:1.4;min-height:37px;margin-top:10px}
+#draw-result strong{color:#fff;display:block}
+.comparison{background:#fff;border:1px solid var(--line)}
+.list-control select{font:600 14px Arial,sans-serif;color:var(--ink);background:var(--paper);padding:10px;border:1px solid var(--line);border-radius:6px;max-width:100%}
+.plot-header{margin:17px 0 12px;font:clamp(22px,2.1vw,28px) Georgia,serif;letter-spacing:-.035em}
+#through{color:var(--sea)}
+.rates{justify-content:flex-start;gap:clamp(30px,5vw,80px);margin-bottom:12px}
+.rates>div{color:var(--rust)}
+.rates>div+div{color:var(--sea)}
+.key{display:flex;align-items:center;gap:7px;font-weight:600;font-size:14px}
+.key:before{content:"";width:19px;border-top:3px dashed}
+.rates>div+div .key:before{border-top-style:solid}
+.rates strong{display:block;font-size:clamp(32px,3.4vw,45px);letter-spacing:-.055em;line-height:1.13;font-variant-numeric:tabular-nums}
+#history svg{display:block;width:100%}
+#history svg text{font-variant-numeric:tabular-nums}
+#award-year{accent-color:var(--sea);display:block;cursor:pointer;width:calc(88% + 16px);margin:0 0 0 calc(8% - 8px);height:28px}
+#year-buttons{position:relative;margin:0 4% 6px 8%;height:28px}
+#year-buttons button{position:absolute;font:600 13px var(--mono);color:var(--quiet);padding:5px;transform:translateX(-50%)}
+#year-buttons button:hover{color:var(--sea);text-decoration:underline}
+#famous{left:37.5%}
+#latest{left:100%}
+#pool-counts{font-size:14px;color:var(--quiet);line-height:1.45}
+#pool-counts b{color:var(--ink)}
+#evidence summary{font-size:14px}
+.evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:4vw;font-size:14px}
+.evidence-grid p{margin:10px 0}
+.evidence-grid table{border-collapse:collapse;width:100%}
+.evidence-grid th,.evidence-grid td{text-align:left;padding:6px 3px;border-bottom:1px solid var(--line)}
+.evidence-grid td:last-child,.evidence-grid th:last-child{text-align:right}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:950px){.list-control{flex-wrap:wrap}.pick small{font-size:12px}.pick span{font-size:11px}}
+@media(max-width:790px){
+  .experiment,.evidence-grid{grid-template-columns:1fr;gap:16px}
+  .experiment{margin-top:20px}
+  .comparison{grid-row:1}
+  .pick{padding:12px 0}
+  .pick b{font-size:16px}
+  #pool .eyebrow{font-size:10px;margin-top:24px}
+}
+@media(max-width:480px){
+  .list-control select{width:100%}
+  .key{font-size:13px}
+  #pool .eyebrow{letter-spacing:.02em}
+  #pool h1{font-size:clamp(37px,10.8vw,47px)}
+  #pool-counts{font-size:13px}
+  #history svg text{font-size:16px;letter-spacing:-.6px}
+  .pick b{font-size:14px}
+  .evidence-grid table{font-size:12px}
+  .slip .label,.ticket-id{font-size:10px}
+}

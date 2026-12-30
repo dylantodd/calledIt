@@ -67,3 +67,30 @@ For the episode audit preserve time-limited misses and ambiguous cases. Summariz
 | Human residents on Mars, 2051 | People residing in a surface habitat during 2051. A probe or a proposed launch cannot settle this. | Check [NASA Mars](https://science.nasa.gov/mars/), the responsible mission operator and independent mission coverage. |
 
 These are research leads based on source review. Neither is a claim of an independently verified video timestamp. No automated monitoring or reminders are active.
+
+## The economics pool
+
+**Question.** Among groups of four distinct economists on a pre-broadcast list, what fraction would include at least one economics laureate by a given award year? This measures how common a headline like “someone picked a future winner” would be under one explicit comparison. It is a retrospective case study outside the eight-episode sample.
+
+**What was on the sheet?** The [still published by MIT](https://news.mit.edu/2016/top-tweets-2016) and [a September 30, 2010 account](https://organizationsandmarkets.com/2010/09/30/oliver-williamson-to-win-physics-nobel/) show the same four economists. The latter predates the 2010 prize announcement. Include every name in that category. Other prize categories are outside this question. Treat the 2010 bet as an inferred target. Under that reading all four missed. The slider changes the last award cycle observed, independently of the gallery's anniversary cutoff.
+
+**Who was already a contender?** Both lists include all four picks. They overlap and neither represents all economists. Neither list establishes who was formally nominated. The lists were available by the US broadcast date. Production could have ended earlier.
+
+| List | Construction | Eligible |
+| --- | --- | ---: |
+| [Thomson selections](https://www.timeshighereducation.com/news/nobel-prize-predictions-2002-10/413621.article) | Economics column, all cohorts published September 23, 2010. Page updated in 2015. Of 37 people, five had already won. | 32 |
+| [Ladbrokes names](https://gregmankiw.blogspot.com/2009/10/nobel-odds.html) | All 32 listed October 8, 2009. Ostrom and Williamson won later that month. Ignore prices, which referred to the 2009 contest. | 30 |
+
+Resolve initials and spelling variants to one person. This includes Schiller → Shiller, Ellinor → Elinor Ostrom, Holmstrom → Holmström and Jorgensen → Jorgenson. The [2006 release](https://thomsonreuters.gcs-web.com/news-releases/news-release-details/thomson-scientific-predicts-nobel-laureates) identifies Jorgenson and three of the show's four picks. Helpman appears in the 2007 cohort. The [American Economic Association list](https://www.aeaweb.org/about-aea/honors-awards/nobel-laureates) supplies the award years. A missing prize field means no match through 2026. Later deaths and other developments never remove people from the frozen lists.
+
+**Exact counts.** For N eligible people and K who won between 2010 and the selected award year inclusive, one-name frequency is K/N. The four-name frequency is
+
+```text
+1 − C(N − K, 4) / C(N, 4)
+```
+
+C(n, 4) counts unordered sets without replacement. Every group gets equal weight. People who shared a prize each count as winners. Counting groups from fixed outcomes requires no assumption that prizes were independent. Draw four samples a single group for illustration. It leaves the chart unchanged.
+
+**Limits.** The 2016 result is a natural milestone because Holmström won that year. We chose the example, the lists and the milestone with hindsight. The comparison describes the chance of finding *any* match in a random group given the observed history. It cannot assign Holmström personal odds, explain how the writers chose the names or establish forecasting skill. The two lists test sensitivity to a modeling choice. They are not independent replications.
+
+[Input rows](../data/nobel.json) · [Year-by-year counts](../data/nobel-results.csv) · [Independent enumeration](../test/nobel.test.mjs)

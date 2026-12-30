@@ -1,12 +1,27 @@
 # Called It?
 
-**Does *The Simpsons* get more right than other shows, or does it just take more shots?**
+**How much of a great TV prediction comes down to taking more shots?**
 
-A small, reproducible study of predictions in *The Simpsons*, *South Park*, *Family Guy* and *Futurama*. Start with a joke, check the dates and try changing the rules.
+In 2010, four kids on *The Simpsons* picked four economists for the Nobel. Nobody got that year's prize right. Six years later, Milhouse's pick won. How often would four names from a public list do at least that well?
 
-**Gallery v0.1.0** · [Interactive report](dist/index.html) · [Case data](data/cases.json) · [Method](docs/method.md) · [Episode queue](data/queue.json)
+![By 2016, 21.9% of individual names and 64.8% of four-name groups from the Thomson list included a winner.](docs/nobel.svg)
 
-Download the repository and open `dist/index.html` in a browser. It runs offline. The source links need a connection.
+**[Interactive report](dist/index.html)** · [Study data](data/nobel.json) · [All 34 comparisons](data/nobel-results.csv) · [Methods](docs/method.md)
+
+Open `dist/index.html` in a browser. Drag the year back to 2010, switch the comparison list, or draw four names. Everything except source links works offline.
+
+## What the headline leaves out
+
+All four economics picks were already public contenders. By 2016, seven of 32 eligible names on Thomson’s list had won. **23,310 of the 35,960** possible groups of four contained a winner. Swap in an earlier bookmaker’s list and the share rises to **85.9%**.
+
+These are historical comparisons. The lists were chosen after the outcome and tell us nothing about the writers’ actual process. [See the names, exclusions and math](docs/method.md#the-economics-pool).
+
+## Beyond Springfield
+
+The gallery tracks nine claims from *The Simpsons*, *South Park*, *Family Guy* and *Futurama*. The pilot starts with a separate draw of eight episodes to look for misses and less famous predictions.
+
+<details>
+<summary>Explore the 20-year rule</summary>
 
 ![Time from broadcast to five selected events. Three occurred within 20 years. Two took longer.](docs/wait.svg)
 
@@ -20,7 +35,11 @@ Of the five deliberately selected events that eventually happened, **three** occ
 
 Each case has a test, a short rationale and [dated sources](data/cases.json). The report also includes two future leads, one partial resemblance and one edited clip. The nine examples come from source research. Full-episode review is pending.
 
-## Find a prediction before searching for a match
+</details>
+
+<details>
+<summary>Screen local captions for possible predictions</summary>
+
 
 **Screening preview · v0.2.0-alpha.1**. Run this from the repository root with Node.js 22 or later.
 
@@ -32,16 +51,19 @@ Open `.local/demo.html`. Try the two timing sliders and inspect the scoreboard. 
 
 Run `node src/screen.mjs` for the eight-episode pilot. It creates `.local/inputs/` and a private report with filenames and source links. Add local captions and rerun. The [screening guide](docs/screening.md) covers transcript quality, optional local AI, on-screen text and the full roster. No real episodes have been marked reviewed.
 
+</details>
+
 ## A pilot with a finish line
 
 | Milestone | Deliverable | Done when |
 | --- | --- | --- |
 | v0.1.0 · Gallery | Nine cases, seven window settings, a reproducible draw and an offline report | Complete. Regeneration and tests pass. |
 | v0.2.0-alpha.1 · Screening | Private queue, fictional example, decision export and timing calculator | Reproduce the demo and keep missing inputs separate from quiet tracks. |
+| Nobel case study | Every economics pick from one scene, checked against two pre-broadcast lists | Complete. Exact counts match independent enumeration. |
 | v0.2.0 · Episode audit | Four review sessions, each covering one show's two episodes | All eight episodes have a review status. Preserve zeroes and missing footage. Freeze candidate criteria before searching for outcomes. |
 | v1.0.0 · Findings | A short report comparing what the episode review found with what fans listed | Publish coverage, candidate yield, unresolved records and one reproducible chart. If evidence is sparse, report that finding and close the pilot. |
 
-The **first release is useful by itself**. A larger comparative study requires a new sampling plan. A show leaderboard, automatic scraping and a complete series archive are outside the pilot.
+The public examples and private screening queue stay separate. A larger comparative study requires a new sampling plan. A show leaderboard, automatic scraping and a complete series archive are outside the pilot.
 
 ## Reproduce it
 
@@ -52,7 +74,10 @@ node --test
 node src/build.mjs --check
 ```
 
-After editing a case, run `node src/build.mjs` and commit the refreshed report, figure and JSON outputs together. The GitHub Actions workflow checks consistency on pushes and pull requests. For static hosting, publish the tracked `dist/` directory with no build command.
+After editing the data, run `node src/build.mjs` and commit the refreshed report, figures, CSV and JSON outputs together. The GitHub Actions workflow checks consistency on pushes and pull requests. For static hosting, publish the tracked `dist/` directory with no build command.
+
+<details>
+<summary>Repository guide</summary>
 
 | File | Purpose |
 | --- | --- |
@@ -63,6 +88,8 @@ After editing a case, run `node src/build.mjs` and commit the refreshed report, 
 | [review.csv](data/review.csv) | Editable episode log. Blank counts mean unreviewed. |
 | [results.json](data/results.json) | Recomputed counts and case IDs at each window |
 | [method.md](docs/method.md) | Eligibility, sampling, evidence checks and an extraction prompt |
+
+</details>
 
 ## Sources and tools
 
